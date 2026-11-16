@@ -2,6 +2,27 @@
 
 Newest first. References only. The method is in the repo files named on each entry.
 
+## 2026-11-17 — Old video pipeline repo
+
+- Link: https://github.com/TeamBlackspire04/Video-Creative-Pipeline
+- Type: GitHub repo
+- Boss's paid and organic-to-DR-paid video script pipeline, about 6–9 months old. Use it for skeleton, structure, and thinking. Notion, fixed variations, and the review version are obsolete.
+- Reference for `agents/video-script-paid` and `agents/video-script-organic`. Not yet a skill. Script bots are still built from Boss's own workflow.
+
+## 2026-11-17 — Current manual Claude video script process
+
+- Link: https://www.loom.com/share/ff8cdd484a0845dd87deacd6ba8b5ab3
+- Type: Loom
+- Gemini forensic breakdown, then a plug-and-play template, then angles, then scripts, then a Google Doc creative brief.
+- Reference for the paid and organic video script bots. Not yet a skill.
+
+## 2026-11-17 — Updated thoughts on the video ad script process
+
+- Link: https://www.loom.com/share/8d10e75f39514fba86b9838a37e6d4ec
+- Type: Loom
+- Boss's updated thoughts on the video ad script process.
+- Reference for the paid and organic video script bots. Not yet a skill.
+
 ## 2026-11-17 — Brand-specific context setup in Claude
 
 - Link: https://www.loom.com/share/13754cc5c90c408094ca5c34f9e9fac4
