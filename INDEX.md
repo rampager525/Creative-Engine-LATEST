@@ -25,7 +25,7 @@ Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`
 | [skills/](skills/README.md) | Skill template only. No skills yet | A skill is proposed or, later, run |
 | [core/](core/README.md) | Universal rules and client-free lessons | Every task reads `core/CURRENT.md` only |
 | [core/templates/ENTRY.md](core/templates/ENTRY.md) | Standard log entry | Writing feedback, tests, or learnings |
-| [context/](context/README.md) | Universal craft docs. Empty until he adds them | A writing task, once files exist |
+| [context/](context/README.md) | Craft context. Start at [context/INDEX.md](context/INDEX.md), then only the chapter it names | A script, static, or other writing task |
 | [brands/](brands/README.md) | Brand folders. Only `_template` exists | Onboarding, or a named brand |
 | [logs/](logs/README.md) | Run logs per bot | End of task, or a weekly review |
 | [learnings/PATTERNS.md](learnings/PATTERNS.md) | Weekly patterns with evidence | Writing a brief, or the weekly routine |
@@ -34,6 +34,13 @@ Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`
 | [harness/](harness/README.md) | Per-harness pointer notes | Setting up or moving harness |
 | [workflows/](workflows/README.md) | Phase 1 handoff | Lead bot is routing a script or static |
 | [docs/](docs/README.md) | Architecture and the rebuild runbook | Changing the system, or moving harness |
+
+## Context
+
+Two book sets, full depth. Load [context/INDEX.md](context/INDEX.md) and only the files it names for this task. Do not load either book whole.
+
+- `context/breakthrough-advertising/` — Breakthrough Advertising
+- `context/16-word-sales-letter/` — The 16-Word Sales Letter
 
 ## Active brand
 

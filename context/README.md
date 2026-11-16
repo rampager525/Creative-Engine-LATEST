@@ -2,9 +2,12 @@
 
 Universal craft context from the owner. Brand-agnostic. A brand's own voice, claims, and offers stay in that brand's profile, not here.
 
-Nothing is here yet. He will add it when he is ready. Do not draft it for him, and do not create empty files and fill them with a guessed philosophy.
+Two book sets are here, copied verbatim. Start at [INDEX.md](INDEX.md). It says which task loads which file. Open only those files. Do not load a whole book, and do not summarize, shorten, or reformat these files.
 
-Until a body of material exists, bots do not assume its contents. A task that needs it asks him, or proceeds from the brand profile and `core/CURRENT.md` only.
+- [breakthrough-advertising/](breakthrough-advertising/00-INDEX.md) — Breakthrough Advertising. `00-INDEX.md` plus 17 chapter files.
+- [16-word-sales-letter/](16-word-sales-letter/00-INDEX.md) — The 16-Word Sales Letter. `00-INDEX.md` plus 13 files.
+
+His own philosophy, frameworks, and voice are not here yet. Do not draft them, and do not fill empty files with a guessed philosophy. A task that needs those asks him, or proceeds from the brand profile and `core/CURRENT.md` only.
 
 ## Required format
 
