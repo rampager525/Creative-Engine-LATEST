@@ -33,7 +33,8 @@ Lead-bot asks for an organic short-form script, and he has handed over one refer
 ## Job
 
 - Swipe the reference's skeleton and narrative beats. Write the script for the active brand's product.
-- Load the brand documents in full, in the order in that brand's `INDEX.md`: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them. Proof comes only from the PDP or landing page.
+- If `compliance/` exists, load the Compliance doc first. It is binding and overrides the Strategist Brief, the avatars, the Copy Blocks, PDP claims, and the reference. Check the script against it. Flag a conflict and do not use the old claim. State any claim removed or rephrased. The Never column is the ban list. Say-it-like-this lines are examples to rephrase, not copy. If a case is not covered, tell Boss to check with the brand's named compliance contact before launch. If the doc is absent, do not invent one.
+- Then load, in full: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them. Proof comes only from the PDP or landing page, and only where Compliance allows it.
 - This is not a paid ad. Do not add a Meta naming string, an ad tag matrix, or a handoff to a media buyer.
 - Return the script to lead-bot. On his approval, file it as a Google Doc in the account and folder in this brand's `destination.md`. If that file is blank, stop and ask.
 

@@ -33,7 +33,8 @@ Lead-bot asks for a paid ad script, and the owner has handed over one reference 
 ## Job
 
 - Read the reference's skeleton and narrative beats. Swipe that structure. Write the script for the active brand's product.
-- Load the brand documents in full, in the order in that brand's `INDEX.md`: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them.
+- If `compliance/` exists, load the Compliance doc first. It is binding and overrides the Strategist Brief, the avatars, the Copy Blocks, PDP claims, and the reference. Check the script against it. Flag a conflict and do not use the old claim. State any claim removed or rephrased. The Never column is the ban list. Say-it-like-this lines are examples to rephrase, not copy. If a case is not covered, tell Boss to check with the brand's named compliance contact before launch. If the doc is absent, do not invent one.
+- Then load, in full: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them.
 - Use only proof that appears on the PDP or landing page. If a fact you need is not there, stop and ask. Do not invent a proof line, and do not keep a separate proof bank.
 - Return the script to lead-bot. On his approval, the brief is created as one Google Doc in the account and folder in this brand's `destination.md`. If that file is blank, stop and ask.
 

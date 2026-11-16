@@ -32,7 +32,8 @@ Lead-bot asks for static concepts, and he has handed over one reference (a stati
 
 - Swipe the reference's skeleton: layout logic, the single idea, and the narrative beat the image has to carry. Restage that for the active brand. Do not go find a second reference.
 - Write the concept name, the on-image copy, and the post copy (headline and primary text) he asked for. If he did not say how many concepts, ask. Do not pick a volume target yourself.
-- Load the brand documents in full, in the order in that brand's `INDEX.md`: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them.
+- If `compliance/` exists, load the Compliance doc first. It is binding and overrides the Strategist Brief, the avatars, the Copy Blocks, PDP claims, and the reference. Check every line against it. Flag a conflict and do not use the old claim. State any claim removed or rephrased. The Never column is the ban list. Say-it-like-this lines are examples to rephrase, not copy. If a case is not covered, tell Boss to check with the brand's named compliance contact before launch. If the doc is absent, do not invent one.
+- Then load, in full: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them.
 - On-image claims come only from the PDP or landing page. If the claim is not there, leave it out and say so. There is no proof bank.
 - Check the concept against `statics/register.md` when that file has rows. If it repeats a source, a headline mechanism, or the same layout with the same angle, reject it and say why.
 - Return the concepts to lead-bot. Image-generation does not run until he approves the copy.

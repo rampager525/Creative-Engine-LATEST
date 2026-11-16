@@ -19,6 +19,6 @@ Run log, then a pattern with evidence, then a skill or `CURRENT.md` change he ha
 
 ## Brands
 
-One folder per brand, copied from `brands/_template`. The brand documents are the Strategist Brief, the Core Avatars, the Core Wound, the Copy Blocks, and the PDP, loaded in full. Skills stay generic. Client material stays in that folder. `core/` receives only lessons rewritten with no client detail. The shared books stay in `context/`.
+One folder per brand, copied from `brands/_template`. The brand documents are the Strategist Brief, the Core Avatars, the Core Wound, the Copy Blocks, and the PDP, loaded in full. A Compliance doc, when the brand has one, is loaded first and overrides the others. Skills stay generic. Client material stays in that folder. `core/` receives only lessons rewritten with no client detail. The shared books stay in `context/`.
 
 The active brand is not written into a global file. The harness session holds it, so the repo itself stays brand-agnostic.

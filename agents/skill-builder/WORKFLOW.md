@@ -53,7 +53,7 @@ Fill every file. The package is complete only when all of these are specific to 
 
 Context load inside the skill is a table of paths and when, taken from `context/INDEX.md`. It is not a copy of the chapters.
 
-Brand load, in full and in this order: the Strategist Brief, the relevant Core Avatar, the Core Wound, the Copy Blocks, the PDP, then `living-memory/` only if that folder exists. Do not summarize those files. Proof comes only from the PDP or landing page. The shared books stay in `context/` and are not copied into the brand folder.
+Brand load, in full. If `compliance/` exists, the Compliance doc is first and binding: it overrides the Strategist Brief, the avatars, the Copy Blocks, PDP claims, and reference ads. The bot checks every output against it, flags a conflict instead of using the old claim, and states any claim removed or rephrased. The Never column is the ban list. Say-it-like-this lines are examples to rephrase, not copy. A case the doc does not cover is sent back to Boss to check with the brand's named compliance contact before launch. If the doc is absent, the bot does not invent one. Then: the Strategist Brief, the relevant Core Avatar, the Core Wound, the Copy Blocks, the PDP, then `living-memory/` only if that folder exists. Do not summarize those files. Proof comes only from the PDP or landing page, and only where Compliance allows it. The shared books stay in `context/` and are not copied into the brand folder.
 
 Output destination is a Google Doc in the Gmail account and folder in that brand's `destination.md`. There is no default. If the file is blank, the bot asks Boss and records his answer. It does not reuse another brand's account.
 

@@ -10,14 +10,17 @@ Breakthrough Advertising and The 16-Word Sales Letter are not in this folder. Lo
 
 Read these in full, in this order. Load the avatar file for the avatar this task is writing to. Skip nothing that exists, and do not replace a file with a recap.
 
-1. `[BRAND] Product Name - Strategist Brief.md`
-2. The relevant `[BRAND] Product Name - Core Avatar N.md`
-3. `[BRAND] Product Name - Core Wound.md`
-4. `[BRAND] Product Name - Copy Blocks.md`
-5. `[BRAND] Product Name - PDP.md` (open the PDF when the original page is needed)
-6. `living-memory/` only if that folder exists
+1. `[BRAND] Product Name - Compliance.md`, only if `compliance/` exists. Load it first.
+2. `[BRAND] Product Name - Strategist Brief.md`
+3. The relevant `[BRAND] Product Name - Core Avatar N.md`
+4. `[BRAND] Product Name - Core Wound.md`
+5. `[BRAND] Product Name - Copy Blocks.md`
+6. `[BRAND] Product Name - PDP.md` (open the PDF when the original page is needed)
+7. `living-memory/` only if that folder exists
 
-Proof comes only from the PDP or landing page. There is no proof bank. Do not invent proof.
+If the Compliance doc exists, it is binding. It overrides the Strategist Brief, the avatars, the Copy Blocks, PDP claims, and reference ads. Check every output against it. Flag a conflict and do not use the old claim. State any claim removed or rephrased. The Never column is the full ban list. Say-it-like-this lines are examples to rephrase, not copy. If a case is not covered, tell Boss to check with the brand's named compliance contact before launch. If the file is absent, do not invent one.
+
+Proof comes only from the PDP or landing page, and only where the Compliance doc allows it. There is no proof bank. Do not invent proof.
 
 ## Brand documents
 
@@ -27,7 +30,8 @@ Proof comes only from the PDP or landing page. There is no proof bank. Do not in
 | [avatars/](avatars/README.md) | One full buyer profile per core avatar |
 | [core-wound/](core-wound/README.md) | Underlying psychology, one matrix per avatar |
 | [copy-blocks/](copy-blocks/README.md) | Emotional drivers, proof appeals, customer phrases |
-| [[BRAND] Product Name - Strategist Brief.md](<[BRAND] Product Name - Strategist Brief.md>) | Boss's strategy instructions. Swap only the marked parts |
+| [compliance/](compliance/README.md) | Optional. Binding when present. What the brand can and cannot say |
+| [[BRAND] Product Name - Strategist Brief.md](<[BRAND] Product Name - Strategist Brief.md>) | Boss's strategy instructions. Swap only the marked parts. It may point at the Compliance doc |
 | [living-memory/](living-memory/README.md) | Tested ads. Only if this brand has already run ads |
 | [destination.md](destination.md) | This brand's Gmail account and Docs folder. No default |
 | [GENERATION-RECIPE.md](GENERATION-RECIPE.md) | The order the docs are made |

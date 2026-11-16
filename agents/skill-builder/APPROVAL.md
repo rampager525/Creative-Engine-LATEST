@@ -19,7 +19,7 @@ Use this before a package goes to Boss, and again before anything becomes live. 
 - [ ] Brand files are named, with the moment each is read. Blank fields stop the bot.
 - [ ] `QA.md` uses the bar in `OPERATOR.md`: above 8.5/10 before he sees it, 8 or 9 of 10 need no edits, his standing order on voice, claims only from the PDP or landing page.
 - [ ] Handoffs name a bot in `agents/INDEX.md`, or say the job ends at the Google Doc.
-- [ ] The skill loads the Strategist Brief, the relevant Core Avatar, the Core Wound, the Copy Blocks, and the PDP, in full, in that order, plus living memory only if the folder exists. Proof is only what is on the PDP or lander.
+- [ ] The skill loads Compliance first when that file exists, and treats it as binding over the Strategist Brief, avatars, Copy Blocks, PDP claims, and reference ads. Then the Strategist Brief, the relevant Core Avatar, the Core Wound, the Copy Blocks, and the PDP, in full, plus living memory only if the folder exists. Proof is only what is on the PDP or lander, and only where Compliance allows it. The bot does not invent a compliance doc.
 - [ ] Destination is a Google Doc in the Gmail account and folder in that brand's `destination.md`. There is no default account.
 - [ ] Logging points at `logs/<slug>/` and the standard entry. The bot does not edit `skills/` itself.
 - [ ] No invented claims, proof, or brand facts. No secrets. The text that will be published has no brand constants, account IDs, channels, or secrets.

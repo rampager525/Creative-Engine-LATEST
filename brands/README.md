@@ -13,11 +13,12 @@ Client material stays in that client's folder. A lesson can be proposed for `cor
 ## Add a brand
 
 1. Copy the template: `cp -R brands/_template brands/<slug>`.
-2. Rename each document with the real brand and product. Keep the doc type (`- PDP`, `- Core Avatar 1`, `- Core Wound`, `- Copy Blocks`, `- Strategist Brief`).
+2. Rename each document with the real brand and product. Keep the doc type (`- PDP`, `- Core Avatar 1`, `- Core Wound`, `- Copy Blocks`, `- Strategist Brief`, `- Compliance` only if they have one).
 3. Follow [GENERATION-RECIPE.md](_template/GENERATION-RECIPE.md). PDP first. Boss makes the avatar, wound, and copy-block docs in Poe today and hands them over. Paste each export in full.
-4. If this brand has never run ads, delete `living-memory/`. Do not invent that folder.
-5. Ask Boss which Gmail account and Google Docs folder this brand uses. Record his answer in `destination.md`. There is no default.
-6. Tell lead-bot to switch to that slug. The harness stores the active slug. Do not write a global "current brand" file.
+4. If this brand has no compliance doc, delete `compliance/`. Do not invent one. If it has one, paste it in full. It is binding.
+5. If this brand has never run ads, delete `living-memory/`. Do not invent that folder.
+6. Ask Boss which Gmail account and Google Docs folder this brand uses. Record his answer in `destination.md`. There is no default.
+7. Tell lead-bot to switch to that slug. The harness stores the active slug. Do not write a global "current brand" file.
 
 ## What is not here yet
 
