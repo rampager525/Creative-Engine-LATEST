@@ -2,7 +2,7 @@
 
 Root map. Update it when a file is added, moved, or retired. Load a file only when this map, or the active brand's index, says the task needs it.
 
-Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`, [OPERATOR.md](OPERATOR.md), [core/CURRENT.md](core/CURRENT.md), and the active brand's `BRAND_PROFILE.md` when a brand is active.
+Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`, [OPERATOR.md](OPERATOR.md), and [core/CURRENT.md](core/CURRENT.md). When a brand is active, read its `INDEX.md`, then the brand documents the task needs, in full, in the order that index gives.
 
 ## Root
 

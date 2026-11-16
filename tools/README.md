@@ -4,12 +4,12 @@ Adapters will live here, one file per tool: what it does, how to set it up on an
 
 Core files name the action (file a Google Doc, render an image). They do not name a harness's connector. The harness note maps the action to its own tools.
 
-## In use, once a brand profile says so
+## In use, once that brand's INDEX says so
 
 | Tool | Role | Secret |
 | --- | --- | --- |
-| Google Docs and Drive | Approved briefs, scripts, and static renders, in the account and folder in that brand's Destinations | Vault label in the brand profile. No global account |
-| kie.ai | Renders static images for image-generation. Model name is set per brand in `brand-files/`, not in this repo | `KIE_API_KEY` in the vault. Never in the repo |
+| Google Docs and Drive | Approved briefs, scripts, and static renders, in the Gmail account and folder in that brand's `destination.md` | Vault label in the brand `INDEX.md`. No default account |
+| kie.ai | Renders static images for image-generation. The model is pinned in the image-generation skill | `KIE_API_KEY` in the vault. Never in the repo |
 | GetHookd | The only ad spy in this engine | Vault label per brand. Bots do not call it yet. He does the research himself |
 | git | Pull, commit, push. The changelog | The harness's own GitHub access |
 

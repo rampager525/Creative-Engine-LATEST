@@ -7,7 +7,7 @@ Two book sets are here, copied verbatim. Start at [INDEX.md](INDEX.md). It says 
 - [breakthrough-advertising/](breakthrough-advertising/00-INDEX.md) — Breakthrough Advertising. `00-INDEX.md` plus 17 chapter files.
 - [16-word-sales-letter/](16-word-sales-letter/00-INDEX.md) — The 16-Word Sales Letter. `00-INDEX.md` plus 13 files.
 
-His own philosophy, frameworks, and voice are not here yet. Do not draft them, and do not fill empty files with a guessed philosophy. A task that needs those asks him, or proceeds from the brand profile and `core/CURRENT.md` only.
+His own philosophy, frameworks, and voice are not here yet. Do not draft them, and do not fill empty files with a guessed philosophy. A task that needs those asks him, or proceeds from the brand folder and `core/CURRENT.md` only.
 
 ## Required format
 

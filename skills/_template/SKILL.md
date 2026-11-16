@@ -11,7 +11,7 @@ Template. Copy this file into a `proposals/<slug>/` package. It becomes `skills/
 
 `description` starts with "Use when" and lists the phrases that should trigger this skill. Example shape: Use when someone says "write a long-form static", "static ad copy", or "advertorial-style static". Do not summarize the steps. Do not say what the skill returns.
 
-One bot, one skill. Brand facts come from the active brand profile, never from this file. Follow [PROTOCOL.md](../../PROTOCOL.md). Do not restate it here. The bot reads this file before any work in its area.
+One bot, one skill. Brand facts come from the active brand folder, never from this file. Follow [PROTOCOL.md](../../PROTOCOL.md). Do not restate it here. The bot reads this file before any work in its area.
 
 Context chapters are loaded from the paths below, at full depth. Do not paste, summarize, or flatten them into this skill.
 
@@ -40,17 +40,21 @@ Paths from `context/INDEX.md`, and the moment each file is opened. Not the text 
 
 Open that book's `source/*.pdf` only for original wording, a full example, or a detail the chapter file does not have.
 
-## Brand files to load
+## Brand documents to load
 
 | When | File |
 | --- | --- |
-| Every task | `brands/<brand>/BRAND_PROFILE.md` |
-| [only if needed] | `profile.md`, the problem folder, or `brand-files/` |
+| First | `brands/<brand>/[BRAND] Product Name - Strategist Brief.md` |
+| Then | the relevant Core Avatar, in full |
+| Then | the Core Wound, in full |
+| Then | the Copy Blocks, in full |
+| Then | the PDP markdown, in full. The PDF when the original page is needed |
+| Only if the folder exists | `living-memory/` |
 
 ## Output
 
 - The artifact.
-- Where it goes: a Google Doc in the brand's Destinations for the active role mode, after Boss approves. No account is hardcoded.
+- Where it goes: a Google Doc in the Gmail account and folder in that brand's `destination.md`, after Boss approves. There is no default account.
 
 ## QA
 

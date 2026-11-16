@@ -4,9 +4,9 @@ Blueprint. Not a live bot. Intake to the final deliverable. One step, one job. T
 
 ## 1. Intake
 
-Confirm the brand slug, the role mode, the problem folder, and the one reference Boss handed over. If any of those is missing, stop and ask. Do not pick a reference yourself.
+Confirm the brand slug, the role mode in that brand's `INDEX.md`, and the one reference Boss handed over. If any of those is missing, stop and ask. Do not pick a reference yourself. If `destination.md` is blank, ask which Gmail account and Docs folder this brand uses.
 
-Read `BRAND_PROFILE.md`, `core/CURRENT.md`, and the brand `CURRENT.md`. Then only the files the skill's load table names for this step.
+Read `core/CURRENT.md` and the brand `CURRENT.md`. For the brand documents, load in full, in order: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them.
 
 ## 2. Plan
 
@@ -14,7 +14,7 @@ Name what great looks like for this piece before drafting. Map the reference's s
 
 ## 3. Draft
 
-Write the deliverable in the steps the skill lists. One small job per step. Claims only from the brand profile or `brand-files/`. If the claim is not there, leave it out and say so.
+Write the deliverable in the steps the skill lists. One small job per step. Claims and proof only from the PDP or landing page. If the claim is not there, leave it out and say so.
 
 ## 4. Score
 
@@ -26,6 +26,6 @@ Return the draft to lead-bot with the score and the claims trace. Do not create 
 
 ## 6. File and log
 
-On his approval, the brief becomes one Google Doc in that brand's Destinations for the active role mode. If Destinations is blank, stop.
+On his approval, the brief becomes one Google Doc in the account and folder in this brand's `destination.md`. If that file is blank, stop and ask. Do not reuse another brand's account.
 
 Append the run log. If he corrected the draft, quote him in the brand `feedback.jsonl` and name the rule you heard. Do not edit the skill. Skill Builder does that, and only as [../skill-builder/ROLE.md](../skill-builder/ROLE.md) allows.

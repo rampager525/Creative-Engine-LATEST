@@ -16,7 +16,7 @@ The map of every file is [INDEX.md](INDEX.md).
 
 ## How a task runs
 
-Pull the repo. Read the bot's role, the operator file, the active brand profile, and only what the index points to. Do the job. Append a run log, update the index, commit as `[bot][brand] what changed`, and push.
+Pull the repo. Read the bot's role, the operator file, the active brand's index, and only what that index points to. Do the job. Append a run log, update the index, commit as `[bot][brand] what changed`, and push.
 
 Scripts start from one reference ad or organic video the owner hands over. The bot swipes that skeleton and narrative structure. He does the creative research himself for now.
 
@@ -40,4 +40,4 @@ Approved briefs and scripts go to Google Docs, in the Google account and Drive f
 
 ## Not in this repo
 
-Secrets, API keys, personal machine paths, and brand facts. Credentials live in a password manager he owns and, when a bot must use one, in that harness's vault. The brand profile stores the label, never the secret.
+Secrets, API keys, personal machine paths, and brand facts. Credentials live in a password manager he owns and, when a bot must use one, in that harness's vault. The brand `INDEX.md` stores the vault label, never the secret.

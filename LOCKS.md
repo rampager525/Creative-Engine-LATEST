@@ -16,10 +16,10 @@ Who owns each file, and who has it claimed right now. Claims should be empty bet
 | `proposals/` | skill-builder | Drafts. Not live. Other bots do not load them as roles or skills |
 | `learnings/PATTERNS.md` | skill-builder | Read |
 | `logs/<bot>/` | That bot | Append only inside their own folder |
-| `brands/<brand>/BRAND_PROFILE.md`, `profile.md`, `brand-files/` | Owner (human), with lead-bot during onboarding | Read. Stop when a field is blank |
+| `brands/<brand>/` documents (PDP, avatars, Core Wound, Copy Blocks, Strategist Brief, destination) | Owner (human), with lead-bot during onboarding | Read in full. Stop when a document is missing. Do not summarize it |
 | `brands/<brand>/CURRENT.md` | skill-builder | Read. An inferred write waits for his approval. A direct correction or a rule he planted is written when he says it |
 | `brands/<brand>/feedback.jsonl`, `tests.jsonl`, `learnings.jsonl` | lead-bot | Any bot that did the work may append one standard entry |
-| `brands/<brand>/problems/` | Owner (human) | A script bot may record the one reference he just handed over, and nothing else |
+| `brands/<brand>/living-memory/` | Owner (human) | Only when the brand has already run ads. Bots do not create it and do not invent entries |
 | `brands/<brand>/statics/register.md` | image-generation | Read. Append a row only after a render he approved |
 | `brands/<brand>/INDEX.md` | lead-bot | Claim, then edit, at the end of a task |
 | `brands/_template/` | Owner (human) | Read. Never put a real brand's facts here |

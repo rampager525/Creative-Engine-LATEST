@@ -53,13 +53,13 @@ Fill every file. The package is complete only when all of these are specific to 
 
 Context load inside the skill is a table of paths and when, taken from `context/INDEX.md`. It is not a copy of the chapters.
 
-Brand-file load names `BRAND_PROFILE.md` every task, `profile.md` when a tool or a number is required, the problem folder when the job writes from it, and `brand-files/` when a claim, a color, or a product likeness is required.
+Brand load, in full and in this order: the Strategist Brief, the relevant Core Avatar, the Core Wound, the Copy Blocks, the PDP, then `living-memory/` only if that folder exists. Do not summarize those files. Proof comes only from the PDP or landing page. The shared books stay in `context/` and are not copied into the brand folder.
 
-Output destination is a Google Doc in the Drive folder for this brand and this role mode, from Destinations in `BRAND_PROFILE.md`. No account is hardcoded. If Destinations is blank, the bot stops.
+Output destination is a Google Doc in the Gmail account and folder in that brand's `destination.md`. There is no default. If the file is blank, the bot asks Boss and records his answer. It does not reuse another brand's account.
 
 Logging: append `logs/<slug>/YYYY-MM-DD.md` as in [../../logs/README.md](../../logs/README.md). Feedback, tests, and learnings use [../../core/templates/ENTRY.md](../../core/templates/ENTRY.md) in that brand's `.jsonl` files. Patterns go to `learnings/PATTERNS.md` on the weekly distill. The bot does not edit `skills/` itself.
 
-QA: the bot revises internally until an honest self-critique is above 8.5/10. Boss never sees a draft below that. The voice is his standing order: pattern-interrupt, stop the scroll, shift beliefs in the audience's language. No boring copy. No watered-down, hedged, safe copy. Claim limits in the brand profile still apply. Bold is not a false claim.
+QA: the bot revises internally until an honest self-critique is above 8.5/10. Boss never sees a draft below that. The voice is his standing order: pattern-interrupt, stop the scroll, shift beliefs in the audience's language. No boring copy. No watered-down, hedged, safe copy. Claims still have to appear on the PDP or landing page. Bold is not a false claim.
 
 Handoffs name a real bot (`lead-bot`, `video-script-paid`, `video-script-organic`, `static-script`, `image-generation`) or say the job ends at the Google Doc. Do not invent a bot that is not in [../INDEX.md](../INDEX.md).
 

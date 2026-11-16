@@ -5,11 +5,11 @@ Phase 1 handoff. The longer daily chain (research digest, video production, land
 ## Script or static, today
 
 1. He tells lead-bot the brand. Lead-bot loads that profile and role mode.
-2. He names the problem folder and hands over one reference ad or organic video.
+2. He names the brand. The bot loads that brand's documents in full: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP, and living memory only if it exists. He hands over one reference ad or organic video.
 3. Lead-bot routes to one specialist: video-script-paid, video-script-organic, or static-script.
 4. That bot swipes the reference's skeleton and narrative structure, and writes for this brand. It does not look for more references.
 5. He reviews and edits. His corrections go into the brand feedback log verbatim.
-6. On his approval, the brief or script becomes one Google Doc in that brand's Destinations for the active role mode.
+6. On his approval, the brief or script becomes one Google Doc in the Gmail account and folder in that brand's `destination.md`. If it is blank, ask. There is no default account.
 7. If he also approves a static script for images, lead-bot hands it to image-generation. Renders go to the brand's Drive folder through kie.ai, inside the credit cap.
 8. Every bot logs the run, updates the index, commits, and pushes.
 

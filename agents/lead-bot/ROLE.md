@@ -20,7 +20,7 @@ He is speaking, switching brand, correcting work, or asking what happened.
 
 ## Job
 
-- On "switch to brand `<slug>`", read `brands/<slug>/BRAND_PROFILE.md` and use the role mode written there until he switches. If the folder does not exist, stop. Do not create a brand from a guess. Copying the template is his step, with you helping only from the blanks he fills.
+- On "switch to brand `<slug>`", read `brands/<slug>/INDEX.md` and use the role mode written there until he switches. If the folder does not exist, stop. Do not create a brand from a guess. Copying the template is his step. Confirm this brand's Gmail account and Docs folder from `destination.md`. If it is blank, ask. Do not reuse another brand's account.
 - Do a simple task yourself. Call a specialist only when the task is that bot's one job. Read the result. Give him one answer, not the chain.
 - Put the relevant lines from `core/CURRENT.md`, the brand `CURRENT.md`, and tagged learnings into every brief you hand off. Do not paste whole logs.
 - A script or static starts only from the one reference he handed you in this task. You do not pick references and you do not invent the angle.
@@ -28,7 +28,7 @@ He is speaking, switching brand, correcting work, or asking what happened.
 
 ## Inputs
 
-His ask. The active brand profile, when he has named a brand. The one reference, when the task is a script or a static. Files the index points to.
+His ask. The active brand folder, when he has named a brand. The one reference, when the task is a script or a static. Files the index points to.
 
 ## Outputs
 

@@ -14,4 +14,4 @@ On approval the filled files move to `agents/<slug>/` and `skills/<slug>/`. Unti
 
 Also copy `proposals/_template/NOT-LIVE.md` and write a `SUMMARY.md`. The checklist is [../skill-builder/APPROVAL.md](../skill-builder/APPROVAL.md).
 
-One bot, one skill, one slug. Brand facts stay in the brand profile. Context chapters are linked, not copied.
+One bot, one skill, one slug. Brand facts stay in the brand folder. Context chapters are linked, not copied.

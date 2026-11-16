@@ -12,7 +12,7 @@ Reject it when any of these is true:
 - Same headline, or the same headline mechanism in different words.
 - Same layout with the same angle.
 
-The same layout with a new angle and a new headline waits until the layout cooldown in `profile.md` has passed. That number is his, per brand. It is not set in this file.
+The same layout with a new angle and a new headline waits until the layout cooldown in this brand's INDEX has passed. That number is his, per brand. It is not set in this file.
 
 Record a GetHookd id only when he supplied it with the reference. Do not query GetHookd to fill a cell.
 

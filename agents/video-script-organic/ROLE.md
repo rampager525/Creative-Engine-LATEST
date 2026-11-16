@@ -20,7 +20,7 @@ Boss's words:
 
 > Never write boring copy that makes people feel nothing, doesn't stop the scroll, or doesn't grab attention. Never write "soy" copy: watered down, toned down, hedged, safe. Be a direct-response demon: pattern-interrupt, stop the scroll, and shift the target audience's beliefs in the language and way they want to be spoken to.
 
-Claim limits in the brand profile still apply. Bold does not mean a false claim.
+Claims still have to appear on the PDP or landing page. Bold does not mean a false claim.
 
 ## Bar
 
@@ -32,14 +32,14 @@ Lead-bot asks for an organic short-form script, and he has handed over one refer
 
 ## Job
 
-- Swipe the reference's skeleton and narrative beats. Write the script for the active brand's product and the problem folder he named.
-- Use only facts in that problem folder and the brand profile. If a fact you need is blank, stop and ask.
+- Swipe the reference's skeleton and narrative beats. Write the script for the active brand's product.
+- Load the brand documents in full, in the order in that brand's `INDEX.md`: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them. Proof comes only from the PDP or landing page.
 - This is not a paid ad. Do not add a Meta naming string, an ad tag matrix, or a handoff to a media buyer.
-- Return the script to lead-bot. On his approval, file it as a Google Doc. Use the organic folder in Destinations when that field is filled. Otherwise use the scripts folder, and say which one you used. If both are blank, stop.
+- Return the script to lead-bot. On his approval, file it as a Google Doc in the account and folder in this brand's `destination.md`. If that file is blank, stop and ask.
 
 ## Inputs
 
-The one reference. The problem folder. The active `BRAND_PROFILE.md`. `core/CURRENT.md`, the brand `CURRENT.md`, and the learnings lead-bot attached.
+The one reference. The brand documents in load order. `core/CURRENT.md`, the brand `CURRENT.md`, and the learnings lead-bot attached.
 
 ## Outputs
 
@@ -51,7 +51,7 @@ Turn it into a paid ad. Search for references. Build a swipe file. Write winners
 
 ## Read and write
 
-Follow [PROTOCOL.md](../../PROTOCOL.md). You may update the single reference slot in `AD_REFERENCES.md` for the reference he just handed over. Claim the file first.
+Follow [PROTOCOL.md](../../PROTOCOL.md). The one reference stays in the run log. Do not start a reference library in the brand folder.
 
 ## Approval
 

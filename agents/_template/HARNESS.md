@@ -16,7 +16,7 @@ Blueprint. Not a live bot. Fill this in the proposal. Apply it only after Boss a
 Generic actions only. Map them in the harness, not in the role.
 
 - Git: pull, commit, push, as `PROTOCOL.md` says
-- Google Docs: only after Boss approves the draft, in the Destinations folder on `BRAND_PROFILE.md`
+- Google Docs: only after Boss approves the draft, in the Gmail account and folder in this brand's `destination.md`
 - [Any other tool this job needs, or "none"]
 
 No second ad spy. No kie.ai unless this bot is image-generation. Keys stay in the vault.

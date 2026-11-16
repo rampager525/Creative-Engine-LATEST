@@ -18,7 +18,7 @@ Every other bot waits until the lead or Boss asks. No need to reply to every mes
 2. Read your `agents/<bot>/ROLE.md`.
 3. Before any work in your area, read `skills/<bot>/SKILL.md`. If that file is not there yet, stop and tell the lead. Do not invent a method. Never create a bot without a skill. A bot with no skill is a persona with no method. Skill-builder is the bot that writes the missing skill, from its ROLE and WORKFLOW, and it does not ship the bot until that skill is in the package Boss approves.
 4. Read `OPERATOR.md`.
-5. Read the active brand's `BRAND_PROFILE.md`. If no brand is active, skip this and do only brand-agnostic work.
+5. If a brand is active, read `brands/<slug>/INDEX.md`. For brand work, then load in full, in this order: the Strategist Brief, the relevant Core Avatar file, the Core Wound, the Copy Blocks, and the PDP. Load `living-memory/` only if that folder exists. Do not summarize those files. If no brand is active, skip this and do only brand-agnostic work. Proof comes only from the PDP or landing page. There is no proof bank.
 6. Read `core/CURRENT.md`.
 7. Open root `INDEX.md`, and the brand `INDEX.md` when a brand is active. Read only the files the index points to for this task. Search logs by tag. Do not read a whole log into context. Do not load `proposals/`. Those drafts are not live roles or skills.
 
@@ -47,7 +47,7 @@ Before editing any other shared file, add a claim row to `LOCKS.md` and pull. If
 
 ## Size caps
 
-Keep these to about one or two pages: `OPERATOR.md`, the bot's `ROLE.md`, the active `BRAND_PROFILE.md`, `core/CURRENT.md`, and this file. If one grows past that, distill it and leave the rest behind `INDEX.md`.
+Keep these to about one or two pages: `OPERATOR.md`, the bot's `ROLE.md`, `core/CURRENT.md`, and this file. Brand documents are loaded in full for the task. Do not shorten them to fit this cap. If one of the short files grows past it, distill it and leave the rest behind `INDEX.md`.
 
 Load anything else only when the index says the task needs it. Long context makes memory lossy.
 
@@ -74,6 +74,6 @@ Store that material as one file per chapter or technique, plus an index that say
 
 ## Where finished work goes
 
-Approved briefs and scripts are Google Docs, in the Google account and Drive folder for this brand and this role mode. Those fields are the Destinations section of `BRAND_PROFILE.md`. Do not file them in Notion or any other doc tool. No account or folder is hardcoded in this repo. If the field is blank, stop and ask.
+Approved briefs and scripts are Google Docs. The Gmail account and the folder come from this brand's `destination.md`. There is no default, and another brand's account is not reused. If the destination is blank, ask Boss and record his answer there, then confirm it is the account he named for this brand. Do not file them in Notion or any other doc tool.
 
 Static images go through kie.ai, called by image-generation. The API key stays in the vault. Never write it into the repo, a skill, a log, a brand file, or a prompt.

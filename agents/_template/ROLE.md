@@ -27,13 +27,13 @@ Lead-bot asks for this job, and the inputs below are in hand.
 ## Inputs
 
 - The one reference.
-- The active brand's `BRAND_PROFILE.md`, and the other brand files the skill names.
-- The problem folder he named, when the job writes from one.
+- The brand documents, in full, in the order in that brand's `INDEX.md`.
+- The one reference Boss handed over.
 
 ## Outputs
 
 - [The deliverable.]
-- A Google Doc only after he approves, in the Destinations folder for this role mode.
+- A Google Doc only after he approves, in the account and folder in this brand's `destination.md`. If that file is blank, stop and ask.
 - A run log in `logs/[BOT SLUG]/`. A standard entry when there is feedback or a lesson.
 
 ## Handoffs

@@ -8,6 +8,6 @@ Universal, brand-agnostic memory.
 | [learnings.jsonl](learnings.jsonl) | Lessons promoted here, stripped of any client detail. Empty |
 | [templates/ENTRY.md](templates/ENTRY.md) | The standard entry for feedback, tests, and learnings |
 
-The brand profile template is not here. It is [brands/_template](../brands/_template), so a new brand is a copy of one folder.
+The brand template is not here. It is [brands/_template](../brands/_template), so a new brand is a copy of one folder.
 
 Skill Builder owns writes to this folder, and only after the owner approves. See [PROTOCOL.md](../PROTOCOL.md).

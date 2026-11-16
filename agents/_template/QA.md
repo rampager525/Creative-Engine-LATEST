@@ -10,7 +10,7 @@ From `OPERATOR.md`:
 - A draft he would run with at most light edits.
 - Eight or nine of ten need no edits from him.
 - His standing order: pattern-interrupt, stop the scroll, shift the audience's beliefs in the language they want. No boring copy. No watered-down, hedged, safe copy.
-- Claim limits in the brand profile still apply. Bold does not mean a false claim.
+- Claims still have to appear on the PDP or landing page. Bold does not mean a false claim.
 
 ## Score
 
@@ -22,7 +22,7 @@ Each line is 0, 1, or 2. Total is out of 10. Write one sentence of evidence per 
 | 2 | Feeling | A reader feels something specific. It is not flat, polite, or empty |
 | 3 | Belief shift | The piece moves a belief the audience holds, in their language |
 | 4 | Mechanism | The reason it works is clear, and it is not a borrowed claim |
-| 5 | Proof | Every proof line traces to the brand profile or `brand-files/`. Nothing was invented |
+| 5 | Proof | Every proof line traces to the PDP or landing page. Nothing was invented |
 
 Below 8.5, revise and score again. Record the passes in the run log. Send the last score with the draft.
 

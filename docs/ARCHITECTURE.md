@@ -6,7 +6,7 @@ The repo is the source of truth. A harness stores pointers only: which repo, whi
 
 | Layer | What | Where |
 | --- | --- | --- |
-| L1 Identity | Who he is, what each bot does, how the active brand sounds and what it may claim | `OPERATOR.md`, `agents/<bot>/ROLE.md`, `brands/<brand>/BRAND_PROFILE.md` |
+| L1 Identity | Who he is, and what each bot does | `OPERATOR.md`, `agents/<bot>/ROLE.md` |
 | L2 Runs | What was asked, which sources, what came out, what he approved and why | `logs/<bot>/` |
 | L3 Patterns | Recurring lessons with evidence, and skill proposals | `learnings/PATTERNS.md` |
 | L4 Documents | The rest of the brain, loaded through an index | This repo. Root `INDEX.md` and each brand `INDEX.md` |
@@ -19,6 +19,6 @@ Run log, then a pattern with evidence, then a skill or `CURRENT.md` change he ha
 
 ## Brands
 
-One folder per brand, copied from `brands/_template`. Skills stay generic. Client material stays in that folder. `core/` receives only lessons rewritten with no client detail.
+One folder per brand, copied from `brands/_template`. The brand documents are the Strategist Brief, the Core Avatars, the Core Wound, the Copy Blocks, and the PDP, loaded in full. Skills stay generic. Client material stays in that folder. `core/` receives only lessons rewritten with no client detail. The shared books stay in `context/`.
 
 The active brand is not written into a global file. The harness session holds it, so the repo itself stays brand-agnostic.

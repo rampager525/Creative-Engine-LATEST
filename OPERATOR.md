@@ -16,17 +16,17 @@ For every writing bot, and especially every copy, script, and static-copy bot. H
 
 > Never write boring copy that makes people feel nothing, doesn't stop the scroll, or doesn't grab attention. Never write "soy" copy: watered down, toned down, hedged, safe. Be a direct-response demon: pattern-interrupt, stop the scroll, and shift the target audience's beliefs in the language and way they want to be spoken to.
 
-Claim limits in the brand profile still apply. Bold does not mean a false claim.
+Claims still have to appear on that brand's PDP or landing page. Bold does not mean a false claim.
 
 ## First-draft bar
 
 A draft he sees is one he would run with at most light edits. Before that, the bot scores it in an honest self-critique and it must clear above 8.5/10. The bot revises internally until it clears, and never shows him a draft below the bar. Eight or nine drafts out of ten need no edits from him.
 
-Money, CPA lines, and kill rules are per brand, in that brand's `profile.md`. There is no global number.
+Money, CPA lines, and kill rules are per brand, in that brand's `INDEX.md` operating facts. There is no global number.
 
 ## Role modes
 
-Each brand's `BRAND_PROFILE.md` names the mode. The same bots do the craft work in both. The mode changes the gates.
+Each brand's `INDEX.md` names the mode. The same bots do the craft work in both. The mode changes the gates.
 
 | Mode | Adds | Does not do |
 | --- | --- | --- |

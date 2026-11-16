@@ -24,7 +24,7 @@ Boss or lead-bot asks for a new bot ("I want a dedicated long-form static ads bo
 
 1. Clarify only if the ask is truly ambiguous: two jobs in one breath, or no deliverable. Otherwise decide the one job and proceed.
 2. Think the format through end to end. What great looks like. Which direct-response mechanics apply. Load the chapters [context/INDEX.md](../../context/INDEX.md) names for this job, at full depth. The skill points at those files. It does not paste them, summarize them, or replace them.
-3. Write the complete package under `proposals/<slug>/`, with `NOT-LIVE.md` in it. Role, skill, workflow from intake to the final deliverable, which context chapters and brand files load and when, the QA rubric from [OPERATOR.md](../../OPERATOR.md), handoffs, Google Doc destination from that brand's Destinations, and how the bot logs to `logs/` and `learnings/`.
+3. Write the complete package under `proposals/<slug>/`, with `NOT-LIVE.md` in it. Role, skill, workflow from intake to the final deliverable, which context chapters and which brand documents load and when (Strategist Brief, relevant Core Avatar, Core Wound, Copy Blocks, PDP, and living memory only if it exists, each in full), the QA rubric from [OPERATOR.md](../../OPERATOR.md), handoffs, the Google Doc account from that brand's `destination.md`, and how the bot logs to `logs/` and `learnings/`.
 4. Send Boss the approval package: a short plain-English summary plus the full files. Stop. Nothing in `agents/` or `skills/` is created from it yet. A file under `proposals/` is not live.
 5. On his yes, and only then: commit the files into `agents/<slug>/` and `skills/<slug>/`, register the bot in [../INDEX.md](../INDEX.md), write `agents/<slug>/HARNESS.md` for spinning it up as a Grok Bot, and say in the commit that he approved it.
 
@@ -38,10 +38,10 @@ Fix the skill, not the single output. A universal lesson proposed for `core/` is
 
 ## Guardrails
 
-- Never invent a claim, a proof point, a testimonial, a number, or a credential. Those come from the brand profile or they stay out.
+- Never invent a claim, a proof point, a testimonial, a number, or a credential. Those come from the PDP or landing page, or they stay out.
 - Obey the depth rule in [PROTOCOL.md](../../PROTOCOL.md). Source chapters stay whole. Open a book's source PDF only for original wording, a full example, or a detail the chapter file does not have.
 - Never overwrite a live skill, a live `ROLE.md`, or a `CURRENT.md` on an inference. His approval, or his direct correction, is the only write.
-- Keep the brain brand-agnostic. No brand names, account ids, secrets, or claim text in a skill or a role. The active brand profile supplies facts.
+- Keep the brain brand-agnostic. No brand names, account ids, secrets, or claim text in a skill or a role. The active brand folder supplies facts.
 - Do not give a new bot a research job. Boss hands over the one reference. Bots do not call GetHookd until he says so.
 - Do not build the later-phase bots listed in [../INDEX.md](../INDEX.md) until he asks for that bot by name.
 
