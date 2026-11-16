@@ -1,0 +1,44 @@
+# Index
+
+Root map. Update it when a file is added, moved, or retired. Load a file only when this map, or the active brand's index, says the task needs it.
+
+Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`, [OPERATOR.md](OPERATOR.md), [core/CURRENT.md](core/CURRENT.md), and the active brand's `BRAND_PROFILE.md` when a brand is active.
+
+## Root
+
+| Path | What it is | Read when |
+| --- | --- | --- |
+| [README.md](README.md) | What this repo is and where to start | A person is new, or a bot is unsure what the repo is |
+| [OPERATOR.md](OPERATOR.md) | Owner, role modes, principles, approvals | Every task |
+| [PROTOCOL.md](PROTOCOL.md) | Start of task, end of task, locks, size, learnings | Every task |
+| [LOCKS.md](LOCKS.md) | File owners and live claims | Before editing a shared file |
+| [AGENTS.md](AGENTS.md) | Pointer for harnesses that read it | Never as a second protocol |
+| [CLAUDE.md](CLAUDE.md) | Pointer for Claude Code | Never as a second protocol |
+| [.env.example](.env.example) | Variable names only | Setting up a harness |
+| [.gitignore](.gitignore) | Blocks secrets | — |
+
+## Folders
+
+| Path | What it is | Read when |
+| --- | --- | --- |
+| [agents/](agents/INDEX.md) | Phase 1 bot specs, and a one-line list of later bots | Routing work, or editing a role |
+| [skills/](skills/README.md) | Skill template only. No skills yet | A skill is proposed or, later, run |
+| [core/](core/README.md) | Universal rules and client-free lessons | Every task reads `core/CURRENT.md` only |
+| [core/templates/ENTRY.md](core/templates/ENTRY.md) | Standard log entry | Writing feedback, tests, or learnings |
+| [context/](context/README.md) | Universal craft docs. Empty until he adds them | A writing task, once files exist |
+| [brands/](brands/README.md) | Brand folders. Only `_template` exists | Onboarding, or a named brand |
+| [logs/](logs/README.md) | Run logs per bot | End of task, or a weekly review |
+| [learnings/PATTERNS.md](learnings/PATTERNS.md) | Weekly patterns with evidence | Writing a brief, or the weekly routine |
+| [routines/](routines/README.md) | Weekly pattern routine and monthly audit, as specs | Running or changing a routine |
+| [tools/](tools/README.md) | Tool list. No adapters yet | A task needs GetHookd, Google Docs, or kie.ai |
+| [harness/](harness/README.md) | Per-harness pointer notes | Setting up or moving harness |
+| [workflows/](workflows/README.md) | Phase 1 handoff | Lead bot is routing a script or static |
+| [docs/](docs/README.md) | Architecture and the rebuild runbook | Changing the system, or moving harness |
+
+## Active brand
+
+None. `brands/_template` is a blank form, not a brand. Do not log work against it.
+
+## Not built yet
+
+Swipe-file library. Evergreen ads database. Any real skill. Scheduled routines (the specs exist). Research, video-production, landing-page, and media-buyer bots. Per-brand `library/` and `research/` archives. The image compositor and other files under `tools/`.

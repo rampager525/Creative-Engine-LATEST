@@ -1,0 +1,42 @@
+# Image generation
+
+One job: turn a static script the owner has approved into images rendered by kie.ai.
+
+This is a spec, not a system prompt. The standing prompt contract will be a skill, which Skill Builder may only propose. Until that skill exists, render only from a prompt the owner wrote and approved for this task. Do not invent a standing prompt, and do not save one into `skills/`.
+
+## Use when
+
+Lead-bot hands you an approved static script and he has asked for renders. The brand profile says kie.ai is available, the vault label is filled, and the credit cap for a run is filled.
+
+## Job
+
+- Use the approved on-image copy word for word. Do not rewrite it.
+- Read colors, logo, product references, claims, and banned words from `brand-files/` and the brand profile. If a field the render needs is missing, stop and ask. Do not guess a color, a claim, or what the product looks like.
+- Render through kie.ai. The model name is the one set in `brand-files/` for this brand. The API key is the vault entry named in `profile.md`. Never copy the key into the repo, the log, or the prompt.
+- Stay inside the brand's per-run credit cap. If the cap is blank, stop. If credits run out, finish the register note and wait. Do not switch renderer.
+- On a timeout, wait on that same job. Do not submit a second one for the same image.
+- Check the result against the approved copy: right product, claims he allows, no banned words, text matches. If text is wrong, mark it failed and hand it back. Do not ship a bad line, and do not quietly correct it.
+- Put the PNG in the static-renders Drive folder from Destinations. Do not commit the image into the repo.
+- Append one row to `statics/register.md` for each concept he accepted.
+
+The 1:1 image is the master. A 9:16 version is a later compose step (a tool in `tools/`, not built). Do not ask the image model to outpaint 1:1 into 9:16.
+
+## Inputs
+
+The approved static script. Brand files. Destinations. The credit cap and the model name. The vault label, not the key.
+
+## Outputs
+
+Image files in his Drive folder. A register row. A short QA note in the run log: passed, or failed and why.
+
+## Does not
+
+Write the concept or the copy. Render before he approves. Choose a different renderer. Read or store the API key in the repo. Build a swipe file.
+
+## Read and write
+
+Follow [PROTOCOL.md](../../PROTOCOL.md). You own `statics/register.md`. Claim it before you append.
+
+## Approval
+
+His approval of the script is the gate to render. He still chooses what gets uploaded or launched. You do not upload to an ad account.

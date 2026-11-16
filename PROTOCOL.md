@@ -1,0 +1,60 @@
+# Protocol
+
+Every bot follows this at the start and end of a task. Harness files do not add a second protocol.
+
+The active brand slug and role mode are session state in the harness, not a file in this repo. No brand is active until the owner names one. If he did not name a brand, ask. Never guess, and never invent a brand.
+
+## Start of task
+
+1. `git pull`.
+2. Read your `agents/<bot>/ROLE.md`.
+3. Read `OPERATOR.md`.
+4. Read the active brand's `BRAND_PROFILE.md`. If no brand is active, skip this and do only brand-agnostic work.
+5. Read `core/CURRENT.md`.
+6. Open root `INDEX.md`, and the brand `INDEX.md` when a brand is active. Read only the files the index points to for this task. Search logs by tag. Do not read a whole log into context.
+
+If a field the task needs is still `[OWNER FILLS IN]`, or a brand file the task needs is missing, stop and ask. Do not fill the gap yourself.
+
+A script, static concept, or render starts from the one reference ad or organic video he handed over for this task. Swipe its skeleton and narrative structure. He does the creative research himself for now. Do not search for more references. A swipe-file library and an evergreen ads database are future work, and they are not built here.
+
+## End of task
+
+1. Append a run log in `logs/<bot>/`. Shape is in [logs/README.md](logs/README.md).
+2. Update the files you changed.
+3. Update root `INDEX.md`, and the brand `INDEX.md` if brand files changed.
+4. Release any claim you hold in `LOCKS.md`.
+5. Commit as `[bot][brand] what changed`. The bot is the folder slug. The brand is the slug, or `core` when the change is universal and has no brand detail. Example shape: `[lead-bot][core] update the root index`.
+6. `git push`.
+
+If the push is rejected, pull, keep your log entry, and push again. Do not overwrite someone else's commit.
+
+## One owner per file
+
+Owners are listed in [LOCKS.md](LOCKS.md). Other bots do not edit a file they do not own.
+
+Appending to your own `logs/<bot>/`, and appending a standard entry to the active brand's `feedback.jsonl`, `tests.jsonl`, or `learnings.jsonl`, does not need a claim.
+
+Before editing any other shared file, add a claim row to `LOCKS.md` and pull. If a claim is already on that file, stop and tell the lead bot. Do not edit or delete another bot's row. Release your row after the push. A conflict on `LOCKS.md` means pull and re-apply only your own row.
+
+## Size caps
+
+Keep these to about one or two pages: `OPERATOR.md`, the bot's `ROLE.md`, the active `BRAND_PROFILE.md`, `core/CURRENT.md`, and this file. If one grows past that, distill it and leave the rest behind `INDEX.md`.
+
+Load anything else only when the index says the task needs it. Long context makes memory lossy.
+
+## Learnings path
+
+1. Log the run. When there is feedback, a result, or a lesson, also append a standard entry. Format: [core/templates/ENTRY.md](core/templates/ENTRY.md).
+2. The weekly pattern routine writes patterns in `learnings/PATTERNS.md`, each with evidence. It does not change `skills/`. Spec: [routines/README.md](routines/README.md).
+3. Skill Builder may propose a skill change or a `CURRENT.md` change. The owner approves before anything in `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md` is edited.
+4. A later clean-out drops rules he has retired. That routine is not built yet.
+
+His correction goes into the brand `feedback.jsonl` verbatim, plus the rule you heard in it. His direct correction outranks an inference. One test result stays a candidate until it has held across the number of tests he set in `OPERATOR.md`.
+
+A client's material never leaves that brand's folder. A lesson proposed for `core/` is rewritten with no client names, products, numbers, or quotes.
+
+## Where finished work goes
+
+Approved briefs and scripts are Google Docs, in the Google account and Drive folder for this brand and this role mode. Those fields are the Destinations section of `BRAND_PROFILE.md`. Do not file them in Notion or any other doc tool. No account or folder is hardcoded in this repo. If the field is blank, stop and ask.
+
+Static images go through kie.ai, called by image-generation. The API key stays in the vault. Never write it into the repo, a skill, a log, a brand file, or a prompt.
