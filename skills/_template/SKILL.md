@@ -1,13 +1,17 @@
 ---
-name: skill-name
-description: Use when [trigger]. What it returns, in one line.
+name: Writing the thing
+description: Use when [trigger phrase], [trigger phrase], [trigger phrase].
 ---
 
-# Skill name
+# [ACTION NAME]
 
 Template. Copy this file into a `proposals/<slug>/` package. It becomes `skills/<slug>/SKILL.md` only after Boss approves. Do not turn this copy into a real skill.
 
-One bot, one skill. The bot slug and this folder slug match. Brand facts come from the active brand profile, never from this file. Follow [PROTOCOL.md](../../PROTOCOL.md). Do not restate it here.
+`name` is the action, not the bot. "Writing long-form static ads", "Writing paid video scripts". The bot's display name is the role and lives on the ROLE, not here. The folder slug matches the bot slug. That slug is the path only.
+
+`description` starts with "Use when" and lists the phrases that should trigger this skill. Example shape: Use when someone says "write a long-form static", "static ad copy", or "advertorial-style static". Do not summarize the steps. Do not say what the skill returns.
+
+One bot, one skill. Brand facts come from the active brand profile, never from this file. Follow [PROTOCOL.md](../../PROTOCOL.md). Do not restate it here. The bot reads this file before any work in its area.
 
 Context chapters are loaded from the paths below, at full depth. Do not paste, summarize, or flatten them into this skill.
 

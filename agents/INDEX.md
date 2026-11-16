@@ -2,18 +2,20 @@
 
 One job per bot. The owner talks only to lead-bot. Specialists wait until lead-bot asks. Specs are in each `ROLE.md`. They are not finished system prompts. A harness writes the prompt from the spec.
 
+A bot's display name is its role. A skill's display name is the action. The slug is only the path, and the two slugs match. No skill file is live yet. The skill column is the name that file will carry. One bot, one skill. No skill-only playbook.
+
 Phase 1 is words plus static renders. No bot here does market research. The owner brings the one reference himself.
 
 ## Phase 1
 
-| Bot | One job |
-| --- | --- |
-| [lead-bot](lead-bot/ROLE.md) | The bot he talks to. Routes, reviews, returns one answer |
-| [skill-builder](skill-builder/ROLE.md) | Bot factory. Also called Workflow Builder. One bot, one skill. Nothing goes live until Boss approves |
-| [video-script-paid](video-script-paid/ROLE.md) | Paid ad scripts, format taken from his reference |
-| [video-script-organic](video-script-organic/ROLE.md) | Organic short-form scripts, format taken from his reference |
-| [static-script](static-script/ROLE.md) | Static concepts and the copy on them |
-| [image-generation](image-generation/ROLE.md) | Renders an approved static script through kie.ai |
+| Slug | Bot | Skill | One job |
+| --- | --- | --- | --- |
+| [lead-bot](lead-bot/ROLE.md) | Lead Bot | — | The bot he talks to. Routes, reviews, returns one answer. It has no craft skill. It points specialists at theirs |
+| [skill-builder](skill-builder/ROLE.md) | Skill Builder | Building a bot from one skill | Bot factory. Also called Workflow Builder. Nothing goes live until Boss approves |
+| [video-script-paid](video-script-paid/ROLE.md) | Paid Video Script Bot | Writing paid video scripts | Paid ad scripts, format taken from his reference |
+| [video-script-organic](video-script-organic/ROLE.md) | Organic Video Script Bot | Writing organic short-form scripts | Organic short-form scripts, format taken from his reference |
+| [static-script](static-script/ROLE.md) | Static Script Bot | Writing static ad concepts and copy | Static concepts and the copy on them |
+| [image-generation](image-generation/ROLE.md) | Image Generation Bot | Rendering an approved static | Renders an approved static script through kie.ai |
 
 ## Later, not built
 

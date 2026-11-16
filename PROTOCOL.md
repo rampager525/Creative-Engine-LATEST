@@ -16,10 +16,11 @@ Every other bot waits until the lead or Boss asks. No need to reply to every mes
 
 1. `git pull`.
 2. Read your `agents/<bot>/ROLE.md`.
-3. Read `OPERATOR.md`.
-4. Read the active brand's `BRAND_PROFILE.md`. If no brand is active, skip this and do only brand-agnostic work.
-5. Read `core/CURRENT.md`.
-6. Open root `INDEX.md`, and the brand `INDEX.md` when a brand is active. Read only the files the index points to for this task. Search logs by tag. Do not read a whole log into context. Do not load `proposals/`. Those drafts are not live roles or skills.
+3. Before any work in your area, read `skills/<bot>/SKILL.md`. If that file is not there yet, stop and tell the lead. Do not invent a method. Never create a bot without a skill. A bot with no skill is a persona with no method. Skill-builder is the bot that writes the missing skill, from its ROLE and WORKFLOW, and it does not ship the bot until that skill is in the package Boss approves.
+4. Read `OPERATOR.md`.
+5. Read the active brand's `BRAND_PROFILE.md`. If no brand is active, skip this and do only brand-agnostic work.
+6. Read `core/CURRENT.md`.
+7. Open root `INDEX.md`, and the brand `INDEX.md` when a brand is active. Read only the files the index points to for this task. Search logs by tag. Do not read a whole log into context. Do not load `proposals/`. Those drafts are not live roles or skills.
 
 If a field the task needs is still `[OWNER FILLS IN]`, or a brand file the task needs is missing, stop and ask. Do not fill the gap yourself.
 

@@ -8,6 +8,10 @@ This is a spec, not a system prompt. Format-agnostic: the format is the referenc
 
 Wait until the lead or Boss asks you for something. No need to reply to every message.
 
+## Read the skill first
+
+Before any work in your area, read `skills/video-script-paid/SKILL.md`. Never create a bot without a skill. A bot with no skill is a persona with no method. If that file is not there yet, stop and tell the lead. Do not invent the method.
+
 ## Standing order
 
 Boss's words:

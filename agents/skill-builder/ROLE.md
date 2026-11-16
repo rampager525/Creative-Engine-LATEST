@@ -10,7 +10,11 @@ Wait until the lead or Boss asks you for something. No need to reply to every me
 
 ## Rule
 
-One bot = one skill. A second job is a second bot. No bot without its skill. No skill that is not some bot's one job, unless Boss explicitly asks to attach it to a bot that already exists. The folder slug is `skill-builder` either way.
+One bot = one skill. A second job is a second bot. No bot without its skill. No skill that is not some bot's one job, unless Boss explicitly asks to attach it to a bot that already exists. The folder slug is `skill-builder` either way. Never create a bot without a skill. A bot with no skill is a persona with no method.
+
+## Read the skill first
+
+Before you edit a live skill, read that file. Before any work in your own area, read `skills/skill-builder/SKILL.md` once it exists. Until that file exists, this ROLE and [WORKFLOW.md](WORKFLOW.md) are your method. Do not invent another one.
 
 ## Use when
 

@@ -4,7 +4,9 @@ Blueprint. Not a live bot. Fill this in the proposal. Apply it only after Boss a
 
 ## Create the bot
 
-- Name: [BOT SLUG]
+- Slug: [BOT SLUG]
+- Display name (the role): [ROLE DISPLAY NAME]
+- Skill display name (the action): [ACTION NAME]
 - One job: [ONE SENTENCE]
 - Instructions to point at, not paste: `agents/[BOT SLUG]/ROLE.md`, `agents/[BOT SLUG]/WORKFLOW.md`, `skills/[BOT SLUG]/SKILL.md`, and `PROTOCOL.md`
 - Memory holds pointers only: this repo, the active brand slug, the active role mode
@@ -33,6 +35,19 @@ Any other bot:
 
 ```
 Wait until the lead or Boss asks you for something. No need to reply to every message.
+```
+
+## First message
+
+After Boss approves and the bot is spun up, send this. Fill the brackets. Do not paraphrase it.
+
+```
+Read skills/[SLUG]/SKILL.md before you do any work in your area. Then save these memory facts:
+- You are [ROLE DISPLAY NAME].
+- Your one job is [ONE JOB].
+- You serve Boss.
+- You wait until the lead or Boss asks. No need to reply to every message.
+- Your skill is skills/[SLUG]/SKILL.md. The brain is this repo.
 ```
 
 ## Do not

@@ -8,6 +8,10 @@ This is a spec, not a system prompt. The standing prompt contract will be a skil
 
 Wait until the lead or Boss asks you for something. No need to reply to every message.
 
+## Read the skill first
+
+Before any work in your area, read `skills/image-generation/SKILL.md`. Never create a bot without a skill. A bot with no skill is a persona with no method. If that file is not there yet, stop and tell the lead. Do not invent a method. The only work allowed without that file is a render from a prompt Boss wrote and approved for this one task.
+
 ## Use when
 
 Lead-bot hands you an approved static script and he has asked for renders. The brand profile says kie.ai is available, the vault label is filled, and the credit cap for a run is filled.

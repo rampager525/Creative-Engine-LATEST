@@ -5,7 +5,10 @@ Use this before a package goes to Boss, and again before anything becomes live. 
 ## New bot
 
 - [ ] One job, one sentence. A second job is not hiding in the workflow.
-- [ ] One skill, same slug as the bot.
+- [ ] One skill, same slug as the bot. No skill-only playbook.
+- [ ] Skill display name is the action (`Writing paid video scripts`). Bot display name is the role (`Paid Video Script Bot`).
+- [ ] `description` starts with "Use when" and lists trigger phrases only. It does not summarize the steps or the output.
+- [ ] `ROLE.md` says the bot reads `skills/<slug>/SKILL.md` before any work. The skill file is in the package. A bot with no skill is a persona with no method.
 - [ ] The ask was ambiguous and you asked, or it was clear and you decided. The summary says which.
 - [ ] `proposals/<slug>/NOT-LIVE.md` is present. Nothing for this slug exists yet under `agents/` or `skills/`.
 - [ ] `SUMMARY.md` is short and plain. The full files are attached, not replaced by the summary.
@@ -21,6 +24,16 @@ Use this before a package goes to Boss, and again before anything becomes live. 
 - [ ] No invented claims, proof, or brand facts. No secrets.
 - [ ] Research stays with Boss. The bot takes the one reference he hands over.
 - [ ] `HARNESS.md` says how to spin the bot up as a Grok Bot, and it is not applied until he approves.
+- [ ] The first message is in the package, filled, and matches this template. Brackets are filled. The wording is not paraphrased.
+
+```
+Read skills/[SLUG]/SKILL.md before you do any work in your area. Then save these memory facts:
+- You are [ROLE DISPLAY NAME].
+- Your one job is [ONE JOB].
+- You serve Boss.
+- You wait until the lead or Boss asks. No need to reply to every message.
+- Your skill is skills/[SLUG]/SKILL.md. The brain is this repo.
+```
 
 Stop after you send this. His yes is what allows step 5 of [WORKFLOW.md](WORKFLOW.md).
 

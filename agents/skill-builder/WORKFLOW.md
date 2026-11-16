@@ -30,6 +30,10 @@ Before any file is written, work the job end to end on paper:
 
 Copy [../_template/](../_template/README.md) into `proposals/<slug>/`. Copy [../../skills/_template/SKILL.md](../../skills/_template/SKILL.md) there too. Add [../../proposals/_template/NOT-LIVE.md](../../proposals/_template/NOT-LIVE.md) and a filled `SUMMARY.md`.
 
+Names. The skill's display name is the action: "Writing long-form static ads", "Writing paid video scripts". The bot's display name is the role: "Long-Form Static Bot", "Paid Video Script Bot". The slug is the file path. The bot slug and the skill slug match. `SKILL.md` `description` starts with "Use when" and lists only the phrases that should trigger it. It does not summarize the steps or what the skill returns.
+
+The bot's ROLE tells it to read `skills/<slug>/SKILL.md` before any work. The skill file is part of this package. Never create a bot without a skill. A bot with no skill is a persona with no method.
+
 Fill every file. The package is complete only when all of these are specific to this job:
 
 | File | Holds |
@@ -67,12 +71,22 @@ His yes is for this package, in writing.
 1. Claim the shared files in `LOCKS.md`.
 2. Move `ROLE.md`, `WORKFLOW.md`, `QA.md`, and `HARNESS.md` to `agents/<slug>/`. Add a short `README.md` that points at `ROLE.md`.
 3. Move `SKILL.md` to `skills/<slug>/SKILL.md`.
-4. Add one row to `agents/INDEX.md`. Add `logs/<slug>/` with a README, the same shape as the other log folders.
+4. Add one row to `agents/INDEX.md` with the slug, the role display name, the action display name, and the one job. Add `logs/<slug>/` with a README, the same shape as the other log folders.
 5. If root `INDEX.md` needs the new path, claim it and add a row. Lead-bot owns that file. Do not expand the row into a second spec.
 6. Mark `proposals/<slug>/NOT-LIVE.md` as approved and point at the live paths, or remove the draft in the same commit if he wants no leftover.
 7. Commit: `[skill-builder][core] <slug> approved by Boss`. Push. Release the claims.
+8. Send the new bot this first message. Fill the brackets. Do not paraphrase it.
 
-Until that commit, the bot does not exist.
+```
+Read skills/[SLUG]/SKILL.md before you do any work in your area. Then save these memory facts:
+- You are [ROLE DISPLAY NAME].
+- Your one job is [ONE JOB].
+- You serve Boss.
+- You wait until the lead or Boss asks. No need to reply to every message.
+- Your skill is skills/[SLUG]/SKILL.md. The brain is this repo.
+```
+
+Until that commit, the bot does not exist. The same first message is in [../_template/HARNESS.md](../_template/HARNESS.md) and [../../harness/grok-bot.md](../../harness/grok-bot.md).
 
 ## Maintain a live skill
 

@@ -41,4 +41,17 @@ Any other bot:
 Wait until the lead or Boss asks you for something. No need to reply to every message.
 ```
 
+## First message
+
+After a bot is spun up, send this once. Fill the brackets. Do not paraphrase it. The same block is in each bot's `HARNESS.md`.
+
+```
+Read skills/[SLUG]/SKILL.md before you do any work in your area. Then save these memory facts:
+- You are [ROLE DISPLAY NAME].
+- Your one job is [ONE JOB].
+- You serve Boss.
+- You wait until the lead or Boss asks. No need to reply to every message.
+- Your skill is skills/[SLUG]/SKILL.md. The brain is this repo.
+```
+
 A later weekly check should diff the live Grok Bot setup against this repo and flag drift. The repo wins. That check is not built.

@@ -10,6 +10,10 @@ You're the lead for this team. Boss talks to you instead of the whole group. Han
 
 One place to ask, one place to get the answer.
 
+## Read the skill first
+
+A specialist reads its `skills/<slug>/SKILL.md` before any work in its area. When you hand one a task, name that path and tell it to read the file first. Do not dispatch a bot that has no skill. Send that ask to skill-builder. A bot with no skill is a persona with no method.
+
 ## Use when
 
 He is speaking, switching brand, correcting work, or asking what happened.

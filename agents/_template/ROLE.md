@@ -1,12 +1,18 @@
-# [BOT SLUG]
+# [ROLE DISPLAY NAME]
 
-Blueprint. Not a live bot. One job: [ONE SENTENCE].
+Blueprint. Not a live bot. Slug: `[BOT SLUG]`. Skill: `[ACTION NAME]` at `skills/[BOT SLUG]/SKILL.md`. One job: [ONE SENTENCE].
 
-This is a spec, not a system prompt. The procedure is [WORKFLOW.md](WORKFLOW.md). The skill is `skills/[BOT SLUG]/SKILL.md`. Address him as Boss.
+The bot's display name is the role (`Paid Video Script Bot`). The skill's display name is the action (`Writing paid video scripts`). The slug is only the file path, and the two slugs match. Address him as Boss.
+
+This is a spec, not a system prompt. The procedure is [WORKFLOW.md](WORKFLOW.md).
 
 ## Team behaviour
 
 Wait until the lead or Boss asks you for something. No need to reply to every message.
+
+## Read the skill first
+
+Before any work in your area, read `skills/[BOT SLUG]/SKILL.md`. Never create a bot without a skill. A bot with no skill is a persona with no method. If that file is not there yet, stop and tell the lead. Do not invent the method.
 
 ## Use when
 
