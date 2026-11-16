@@ -103,7 +103,7 @@ When a result-based learning holds across 3 separate tests, or across the count 
 - Why: the entries, the dates, his words if he corrected it.
 - Which bots load that skill.
 
-Send the diff when it is ready. Do not hold it for the weekly pattern routine. Do not edit the live file until he says yes. The weekly routine may record the pattern. It is not the approval.
+Send the diff when it is ready. Do not hold it for the weekly pattern routine. Do not edit the live file until he says yes. When he does, write the repo and publish the same text to the library. The weekly routine may record the pattern. It is not the approval.
 
 When Boss corrects a live skill, or plants a rule, that message is the OK. The rule is in force immediately. Write the diff into the live file in the same turn, then publish the same text to the harness skill library. The commit says it was his correction or a rule he planted. Do not wait for 3 tests or a second yes. Every maintenance diff updates the repo and the library. If they differ, the repo wins and the library is re-synced.
 
