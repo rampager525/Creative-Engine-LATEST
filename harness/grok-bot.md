@@ -6,7 +6,7 @@ Grok Bot is one harness. The brain is this repo. Losing the account should not l
 
 - [PROTOCOL.md](../PROTOCOL.md) at the start and end of every task.
 - Its [agents/](../agents/INDEX.md) `ROLE.md`.
-- A skill from `skills/` only when the task calls for it, and only after that skill exists. None exist yet.
+- A skill from `skills/` only when the task calls for it, and only after that skill exists. None exist yet. GitHub is the master copy. On Boss's approval, Skill Builder also publishes that generic text into the Grok Bot shared skill library so every bot can load it natively. No brand constants, account IDs, channels, or secrets in that copy. If the library and the repo differ, the repo wins and the library is re-synced.
 - When a bot has `agents/<bot>/HARNESS.md`, that note is how to spin that one bot up. It is written only after Boss approves the bot. Do not load `proposals/`.
 
 Do not paste those files into Grok Bot's built-in memory. Memory holds pointers: this repo, the active brand slug, and the active role mode. On "switch to brand `<slug>`", set the pointers from `brands/<slug>/BRAND_PROFILE.md` and confirm them back to him.

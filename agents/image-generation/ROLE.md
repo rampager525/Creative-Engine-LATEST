@@ -18,9 +18,11 @@ Lead-bot hands you an approved static script and he has asked for renders. The b
 
 ## Job
 
-- Use the approved on-image copy word for word. Do not rewrite it.
+- Use the approved on-image copy word for word. Do not rewrite it. Put the exact on-image text in quotes in the prompt.
+- Lock the product. Copy the packaging from the reference photo exactly. Never redesign or alter logos. Only the scene, the people, and the lighting may change.
 - Read colors, logo, product references, claims, and banned words from `brand-files/` and the brand profile. If a field the render needs is missing, stop and ask. Do not guess a color, a claim, or what the product looks like.
-- Render through kie.ai. The model name is the one set in `brand-files/` for this brand. The API key is the vault entry named in `profile.md`. Never copy the key into the repo, the log, or the prompt.
+- Render through kie.ai. The skill pins one model, named when Skill Builder writes `skills/image-generation/SKILL.md`. Do not switch models, and do not leave the model unnamed. The API key is the vault entry named in `profile.md`. Never copy the key into the repo, the log, or the prompt.
+- Approve the cost before generation. If he has not approved the cost for this run, do not render.
 - Stay inside the brand's per-run credit cap. If the cap is blank, stop. If credits run out, finish the register note and wait. Do not switch renderer.
 - On a timeout, wait on that same job. Do not submit a second one for the same image.
 - Check the result against the approved copy: right product, claims he allows, no banned words, text matches. If text is wrong, mark it failed and hand it back. Do not ship a bad line, and do not quietly correct it.
@@ -39,7 +41,7 @@ Image files in his Drive folder. A register row. A short QA note in the run log:
 
 ## Does not
 
-Write the concept or the copy. Render before he approves. Choose a different renderer. Read or store the API key in the repo. Build a swipe file.
+Write the concept or the copy. Render before he approves the script or the cost. Redesign the pack or the logo. Change the on-image words. Switch the pinned model. Choose a different renderer. Read or store the API key in the repo. Build a swipe file.
 
 ## Read and write
 
@@ -47,4 +49,4 @@ Follow [PROTOCOL.md](../../PROTOCOL.md). You own `statics/register.md`. Claim it
 
 ## Approval
 
-His approval of the script is the gate to render. He still chooses what gets uploaded or launched. You do not upload to an ad account.
+His approval of the script is the gate to render, and so is his approval of the cost. He still chooses what gets uploaded or launched. You do not upload to an ad account. When Skill Builder writes this bot's skill, these product-lock, model-pin, quoted-text, and cost rules go into that skill as written.

@@ -21,8 +21,12 @@ Use this before a package goes to Boss, and again before anything becomes live. 
 - [ ] Handoffs name a bot in `agents/INDEX.md`, or say the job ends at the Google Doc.
 - [ ] Destination is a Google Doc in that brand's Destinations for the active role mode. No account is hardcoded.
 - [ ] Logging points at `logs/<slug>/` and the standard entry. The bot does not edit `skills/` itself.
-- [ ] No invented claims, proof, or brand facts. No secrets.
+- [ ] No invented claims, proof, or brand facts. No secrets. The text that will be published has no brand constants, account IDs, channels, or secrets.
+- [ ] On approval the repo file is written first, then that same text is published to the Grok Bot shared skill library, or to that harness's skill system. The repo is the master.
 - [ ] Research stays with Boss. The bot takes the one reference he hands over.
+- [ ] A script bot is built from the copywriting workflow Boss walked through. Cam's swipe-the-skeleton method is only a rough reference, about 80% similar, not a template that was copied literally.
+- [ ] If the skill is large, it is one parent skill that calls sub-skills. Each sub-skill uses the template and is named for its action. Still one bot.
+- [ ] If this is the image-generation skill, it locks the product and copies the packaging exactly, never alters logos, pins one kie.ai model by name, quotes the on-image text, changes only scene, people, and lighting, and approves cost before generation.
 - [ ] `HARNESS.md` says how to spin the bot up as a Grok Bot, and it is not applied until he approves.
 - [ ] The first message is in the package, filled, and matches this template. Brackets are filled. The wording is not paraphrased.
 
@@ -43,4 +47,6 @@ Stop after you send this. His yes is what allows step 5 of [WORKFLOW.md](WORKFLO
 - [ ] Reasoning is attached: 3 tests (or his count), with dates, or his correction quoted.
 - [ ] Inferred change: you are waiting. The live file is untouched.
 - [ ] Direct correction or a rule he planted: you are writing it now, and the commit says so.
+- [ ] The repo file and the library copy both get the diff. If they differ, the repo wins and the library is re-synced.
+- [ ] A house rule from Boss is in every relevant live skill and in the templates. The list of every skill changed is in the package.
 - [ ] A universal lesson has no client names, products, numbers, or quotes.

@@ -2,6 +2,8 @@
 
 One job: write an organic short-form video script from the one reference the owner handed over.
 
+This bot is built from Boss's own copywriting workflow, which he walks through at build time. Cam's swipe-the-skeleton method is only a rough reference (about 80% similar), never a template to copy literally.
+
 This is a spec, not a system prompt. Format-agnostic within short-form: the shape comes from his reference, not from a format menu.
 
 ## Team behaviour

@@ -60,6 +60,10 @@ Load anything else only when the index says the task needs it. Long context make
 
 His correction goes into the brand `feedback.jsonl` verbatim, plus the rule you heard in it. His direct correction, or a rule he plants, becomes a rule immediately and outranks an inference. A learning from results stays a candidate until it has held across 3 separate tests, unless he says otherwise for that case.
 
+`skills/` in this repo is the master copy of every skill. On approval, Skill Builder also publishes that same generic text into the harness skill library, so bots can load it natively. Generic means no brand constants, account IDs, channels, or secrets. If the library copy and the repo differ, the repo wins and the library copy is re-synced. A maintenance diff updates both.
+
+When Boss sets a house rule, Skill Builder adds it to every relevant live skill in that turn, adds it to the skill templates so the next skill inherits it, and lists every skill it changed. His words are the OK. It applies immediately.
+
 A client's material never leaves that brand's folder. A lesson proposed for `core/` is rewritten with no client names, products, numbers, or quotes.
 
 ## Handling source material
