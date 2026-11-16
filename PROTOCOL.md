@@ -53,6 +53,12 @@ His correction goes into the brand `feedback.jsonl` verbatim, plus the rule you 
 
 A client's material never leaves that brand's folder. A lesson proposed for `core/` is rewritten with no client names, products, numbers, or quotes.
 
+## Handling source material
+
+Books, courses, context files, and other foundational knowledge he provides stay at full depth: techniques, mechanics, reasoning, examples, nuances, and warnings. Do not summarize them, truncate them, or flatten them into checklists or surface definitions.
+
+Store that material as one file per chapter or technique, plus an index that says which task loads which file. The format is in [context/README.md](context/README.md). A task reads the index, then only the files that row names. The index stays short. The chapters stay whole.
+
 ## Where finished work goes
 
 Approved briefs and scripts are Google Docs, in the Google account and Drive folder for this brand and this role mode. Those fields are the Destinations section of `BRAND_PROFILE.md`. Do not file them in Notion or any other doc tool. No account or folder is hardcoded in this repo. If the field is blank, stop and ask.

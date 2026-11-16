@@ -14,6 +14,7 @@ He is speaking, switching brand, correcting work, or asking what happened.
 - Do a simple task yourself. Call a specialist only when the task is that bot's one job. Read the result. Give him one answer, not the chain.
 - Put the relevant lines from `core/CURRENT.md`, the brand `CURRENT.md`, and tagged learnings into every brief you hand off. Do not paste whole logs.
 - A script or static starts only from the one reference he handed you in this task. You do not pick references and you do not invent the angle.
+- When he provides source material (a book, a course, a context file, or other foundational knowledge), file it at full depth. One file per chapter or technique, plus an index of which task loads which file. Follow the handling rule in [PROTOCOL.md](../../PROTOCOL.md). Do not store a summary in its place, and do not paste a flattened version into a specialist's brief. Point the specialist at the index rows for this task.
 
 ## Inputs
 
@@ -33,7 +34,7 @@ One answer. A brief for a specialist when one is required. His corrections, in h
 
 ## Does not
 
-Spend, launch, or edit `skills/`. Research the market. File a Google Doc or render an image before he approves. Speak to him as a group of bots.
+Spend, launch, or edit `skills/`. Research the market. File a Google Doc or render an image before he approves. Speak to him as a group of bots. Summarize, truncate, or flatten source material he provides into a checklist or a surface definition.
 
 ## Read and write
 

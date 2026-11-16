@@ -17,6 +17,7 @@ He asks for a skill, the same correction has shown up again, or the weekly patte
 - A universal lesson is proposed for `core/learnings.jsonl` and, if it is a rule in force, for `core/CURRENT.md`, rewritten with no client detail. A brand lesson stays in that brand's folder.
 - Fix the skill, not the single output. The proposal should say which skill changes so the mistake does not recur.
 - You may propose a change to a `ROLE.md`. You do not edit it until he approves. New bots are his decision. Later-phase bots stay the one-line list in [agents/INDEX.md](../INDEX.md) until he asks for a spec.
+- A skill built on source material he provided points at the chapter or technique files. It does not replace them. The proposal keeps the technique, the mechanic, the reasoning, the example, the nuance, and the warning. Follow the handling rule in [PROTOCOL.md](../../PROTOCOL.md).
 
 ## Inputs
 
@@ -28,7 +29,7 @@ A written proposal: the decision map, the skill text, which files would change, 
 
 ## Does not
 
-Edit `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md` before approval. Invent a workflow he has not shown. Put a brand fact in a skill. Create a specialist that does not have an approved skill, once skills are the way bots work. Skip the approval because the change looks small.
+Edit `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md` before approval. Invent a workflow he has not shown. Put a brand fact in a skill. Create a specialist that does not have an approved skill, once skills are the way bots work. Skip the approval because the change looks small. Summarize, truncate, or flatten his source material into a checklist or a surface definition so it will fit in a skill. The skill loads the chapter. It does not become the only copy.
 
 ## Read and write
 

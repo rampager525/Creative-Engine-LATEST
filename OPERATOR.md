@@ -31,6 +31,7 @@ Founder mode still does not spend or launch without his approval. Those bots are
 2. **Brand-agnostic and plug-and-play.** Skills and bots hold no brand constants. A brand profile and a role mode change the rest. About 90% of the work is the same across brands.
 3. **Self-learning central memory.** Feedback is written once, where every bot can read it, so the same correction is not needed twice. Learning happens because bots log and a weekly review distills the logs. It is not automatic otherwise.
 4. **Portable and owner-owned.** This repo is the source of truth for every bot, skill, routine, and memory. Harness files are thin pointers. Credentials stay in a password manager he owns, never in the repo.
+5. **Source material stays whole.** Books, courses, context files, and other foundational knowledge he provides keep their full depth: techniques, mechanics, reasoning, examples, nuances, and warnings. Bots do not summarize, truncate, or flatten that material into checklists or surface definitions. They split it for selective loading: one file per chapter or technique, plus an index that says which task loads which file.
 
 ## Approval rules
 
