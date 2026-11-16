@@ -35,6 +35,7 @@ Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`
 | [harness/](harness/README.md) | Per-harness pointer notes | Setting up or moving harness |
 | [workflows/](workflows/README.md) | Phase 1 handoff | Lead bot is routing a script or static |
 | [docs/](docs/README.md) | Architecture and the rebuild runbook | Changing the system, or moving harness |
+| [resources/](resources/README.md) | Learning links Boss has shared. References, not instructions | He shares a link, or someone is looking up where a tutorial was used |
 
 ## Context
 

@@ -20,7 +20,7 @@ Pull the repo. Read the bot's role, the operator file, the active brand's index,
 
 Scripts start from one reference ad or organic video the owner hands over. The bot swipes that skeleton and narrative structure. He does the creative research himself for now.
 
-Approved briefs and scripts go to Google Docs, in the Google account and Drive folder named in that brand's profile. Static images are rendered with kie.ai. Keys stay in a vault he owns.
+Approved briefs and scripts go to Google Docs, in the Gmail account and folder in that brand's `destination.md`. Static images are rendered with kie.ai. Keys stay in a vault he owns.
 
 ## What lives where
 
@@ -37,6 +37,7 @@ Approved briefs and scripts go to Google Docs, in the Google account and Drive f
 | [routines/](routines/README.md) | Planned weekly pattern routine and monthly audit |
 | [tools/](tools/README.md) | Tool adapters. Readme only for now |
 | [harness/](harness/README.md) | How each harness loads this repo |
+| [resources/](resources/README.md) | Appendix of learning links Boss has shared. Not the method |
 
 ## Not in this repo
 
