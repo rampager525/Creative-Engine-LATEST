@@ -40,13 +40,13 @@ Boss uses the Poe bot **Copy Blocks Extract**. He pastes in the sales letter or 
 
 Last of the required docs. Start from `[BRAND] Product Name - Strategist Brief.md`. Swap only the brand, product, niche, avatar, and focus-angle markers. The rest of the skeleton stays. It is filled from the documents above, not from memory.
 
-The brief may contain its own compliance section. That section points at the Compliance doc when the brand has one. It does not replace that doc.
+The brief may contain its own compliance section. That section points at the Compliance doc when the brand has one. It does not replace that doc, and it does not set precedence. Precedence is the Compliance precedence line in the brand README.
 
 ## Compliance, if the brand has one
 
 Not part of the Poe sequence, and not universal. If the team has a "what we can and can't say" document, paste it in full as `compliance/[BRAND] Product Name - Compliance.md`. If they do not, delete `compliance/`. Do not invent it.
 
-When it exists it is binding and is loaded before the Strategist Brief. It overrides this brief, the avatars, the Copy Blocks, PDP claims, and reference ads.
+Write a **Compliance precedence** line in the brand README that says whether and how the doc takes precedence. If that line is missing, a bot asks Boss and does not assume.
 
 ## After the docs
 

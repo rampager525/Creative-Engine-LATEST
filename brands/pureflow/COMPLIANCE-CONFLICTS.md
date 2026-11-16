@@ -1,6 +1,10 @@
 # Compliance conflicts — PureFlow
 
-The Compliance doc wins. These lines appear in older docs. Bots must not lift them into customer-facing copy. Flag the conflict, use the approved wording when there is one, and state what was removed or rephrased.
+This rule is specific to PureFlow. It is not universal.
+
+If any foundational doc (Strategist Brief, Core Avatars, Core Wound, Copy Blocks, PDP, reference ads) conflicts with the compliance doc, the compliance doc always takes precedence and overrides it, purely on compliance matters: claims, wording, and what can and cannot be said or shown. On everything else (strategy, psychology, avatars, angles), the foundational docs still stand.
+
+These lines are compliance conflicts. Bots must not lift them into customer-facing copy. Flag the conflict, use the approved wording when there is one, and state what was removed or rephrased.
 
 The Never column in `compliance/[PUREFLOW] Emergency Water Filter Straw - Compliance.md` is the ban list. Say-it-like-this lines are examples to rephrase, not copy.
 

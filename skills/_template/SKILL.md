@@ -44,7 +44,7 @@ Open that book's `source/*.pdf` only for original wording, a full example, or a 
 
 | When | File |
 | --- | --- |
-| First, only if the folder exists | `brands/<brand>/compliance/[BRAND] Product Name - Compliance.md`. Binding. Overrides the rows below |
+| When the folder exists | `brands/<brand>/compliance/[BRAND] Product Name - Compliance.md`. Precedence is the brand README's Compliance precedence line. If that line is missing, ask and do not assume |
 | Then | `brands/<brand>/[BRAND] Product Name - Strategist Brief.md` |
 | Then | the relevant Core Avatar, in full |
 | Then | the Core Wound, in full |

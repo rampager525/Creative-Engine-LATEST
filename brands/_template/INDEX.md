@@ -10,7 +10,7 @@ Breakthrough Advertising and The 16-Word Sales Letter are not in this folder. Lo
 
 Read these in full, in this order. Load the avatar file for the avatar this task is writing to. Skip nothing that exists, and do not replace a file with a recap.
 
-1. `[BRAND] Product Name - Compliance.md`, only if `compliance/` exists. Load it first.
+1. `[BRAND] Product Name - Compliance.md`, only if `compliance/` exists. Read it before writing. Whether it overrides anything is the Compliance precedence line in this brand's README. If that line is missing, ask Boss and do not assume.
 2. `[BRAND] Product Name - Strategist Brief.md`
 3. The relevant `[BRAND] Product Name - Core Avatar N.md`
 4. `[BRAND] Product Name - Core Wound.md`
@@ -18,9 +18,9 @@ Read these in full, in this order. Load the avatar file for the avatar this task
 6. `[BRAND] Product Name - PDP.md` (open the PDF when the original page is needed)
 7. `living-memory/` only if that folder exists
 
-If the Compliance doc exists, it is binding. It overrides the Strategist Brief, the avatars, the Copy Blocks, PDP claims, and reference ads. Check every output against it. Flag a conflict and do not use the old claim. State any claim removed or rephrased. The Never column is the full ban list. Say-it-like-this lines are examples to rephrase, not copy. If a case is not covered, tell Boss to check with the brand's named compliance contact before launch. If the file is absent, do not invent one.
+If the Compliance doc is absent, do not invent one. If it is present, apply it only as the brand README's Compliance precedence line says. When that line says to apply it: the Never column is the ban list, Say-it-like-this lines are examples to rephrase and not copy, flag a conflict instead of using the old claim, and state any claim removed or rephrased. A case the doc does not cover: tell Boss to check with the brand's named compliance contact before launch.
 
-Proof comes only from the PDP or landing page, and only where the Compliance doc allows it. There is no proof bank. Do not invent proof.
+Proof comes only from the PDP or landing page. There is no proof bank. Do not invent proof.
 
 ## Brand documents
 
@@ -30,7 +30,7 @@ Proof comes only from the PDP or landing page, and only where the Compliance doc
 | [avatars/](avatars/README.md) | One full buyer profile per core avatar |
 | [core-wound/](core-wound/README.md) | Underlying psychology, one matrix per avatar |
 | [copy-blocks/](copy-blocks/README.md) | Emotional drivers, proof appeals, customer phrases |
-| [compliance/](compliance/README.md) | Optional. Binding when present. What the brand can and cannot say |
+| [compliance/](compliance/README.md) | Optional. Precedence is the Compliance precedence line in the brand README |
 | [[BRAND] Product Name - Strategist Brief.md](<[BRAND] Product Name - Strategist Brief.md>) | Boss's strategy instructions. Swap only the marked parts. It may point at the Compliance doc |
 | [living-memory/](living-memory/README.md) | Tested ads. Only if this brand has already run ads |
 | [destination.md](destination.md) | This brand's Gmail account and Docs folder. No default |

@@ -6,7 +6,7 @@ Blueprint. Not a live bot. Intake to the final deliverable. One step, one job. T
 
 Confirm the brand slug, the role mode in that brand's `INDEX.md`, and the one reference Boss handed over. If any of those is missing, stop and ask. Do not pick a reference yourself. If `destination.md` is blank, ask which Gmail account and Docs folder this brand uses.
 
-Read `core/CURRENT.md` and the brand `CURRENT.md`. If `compliance/` exists, load the Compliance doc first. It is binding and overrides the other brand documents and the reference. Check the draft against it, flag conflicts, and state any claim removed or rephrased. If it is absent, do not invent one. Then load in full: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them.
+Read `core/CURRENT.md` and the brand `CURRENT.md`. Load in full: Strategist Brief, the relevant Core Avatar, Core Wound, Copy Blocks, PDP. Then `living-memory/` only if the folder exists. Do not summarize them. If `compliance/` exists, read it and follow the Compliance precedence line in that brand's README. If that line is missing, ask Boss and do not assume. If the doc is absent, do not invent one.
 
 ## 2. Plan
 

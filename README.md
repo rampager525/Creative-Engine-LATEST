@@ -2,7 +2,7 @@
 
 A private, brand-agnostic brain for a team of single-job bots that write ad scripts and static ads for e-commerce brands. The repo is the source of truth. A harness (Grok Bot, Claude Code, Hermes, or another) only runs it.
 
-The owner is a direct-response creative strategist. He works client brands in **client strategist** mode and his own brand in **founder / operator** mode. The first test brand is [PureFlow](brands/pureflow/README.md): Emergency Water Filter Straw, no ads launched yet, with a binding compliance doc.
+The owner is a direct-response creative strategist. He works client brands in **client strategist** mode and his own brand in **founder / operator** mode. The first test brand is [PureFlow](brands/pureflow/README.md): Emergency Water Filter Straw, no ads launched yet. Its own README sets how the compliance doc takes precedence. That rule is not universal.
 
 ## Start here
 

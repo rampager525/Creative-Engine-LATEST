@@ -15,7 +15,7 @@ Client material stays in that client's folder. A lesson can be proposed for `cor
 1. Copy the template: `cp -R brands/_template brands/<slug>`.
 2. Rename each document with the real brand and product. Keep the doc type (`- PDP`, `- Core Avatar 1`, `- Core Wound`, `- Copy Blocks`, `- Strategist Brief`, `- Compliance` only if they have one).
 3. Follow [GENERATION-RECIPE.md](_template/GENERATION-RECIPE.md). PDP first. Boss makes the avatar, wound, and copy-block docs in Poe today and hands them over. Paste each export in full.
-4. If this brand has no compliance doc, delete `compliance/`. Do not invent one. If it has one, paste it in full. It is binding.
+4. If this brand has no compliance doc, delete `compliance/`. Do not invent one. If it has one, paste it in full, and write a **Compliance precedence** line in the brand README. If that line is missing, a bot asks Boss and does not assume.
 5. If this brand has never run ads, delete `living-memory/`. Do not invent that folder.
 6. Ask Boss which Gmail account and Google Docs folder this brand uses. Record his answer in `destination.md`. There is no default.
 7. Tell lead-bot to switch to that slug. The harness stores the active slug. Do not write a global "current brand" file.
@@ -25,7 +25,7 @@ Client material stays in that client's folder. A lesson can be proposed for `cor
 | Slug | What it is |
 | --- | --- |
 | [_template](_template) | Blank form. Not a brand |
-| [pureflow](pureflow/README.md) | First test brand. Emergency Water Filter Straw. No ads launched yet. Binding compliance doc |
+| [pureflow](pureflow/README.md) | First test brand. Emergency Water Filter Straw. No ads launched yet. Compliance precedence is set in its README, for this brand only |
 
 ## What is not here yet
 

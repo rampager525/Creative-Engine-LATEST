@@ -30,7 +30,7 @@ The focus angle is {{FOCUS_ANGLE}}.
 
 ## Compliance
 
-This brief may contain its own compliance section. That section points at `compliance/[BRAND] Product Name - Compliance.md` when the brand has one. The Compliance doc is binding and overrides this brief. If the brand has no compliance doc, leave this section as a pointer and do not invent rules.
+This brief may contain its own compliance section. That section points at `compliance/[BRAND] Product Name - Compliance.md` when the brand has one. Whether that doc takes precedence over this brief is the Compliance precedence line in the brand README, not a universal rule. If the brand has no compliance doc, leave this section as a pointer and do not invent rules.
 
 ## Attached
 

@@ -48,7 +48,7 @@ Two book sets, full depth. Load [context/INDEX.md](context/INDEX.md) and only th
 
 `brands/_template` is a blank form, not a brand. Do not log work against it.
 
-[brands/pureflow](brands/pureflow/README.md) is the first test brand: Emergency Water Filter Straw. No ads have launched. The Compliance doc is binding and is loaded first. The harness still has no brand selected until Boss says to switch. Do not treat PureFlow as the global current brand.
+[brands/pureflow](brands/pureflow/README.md) is the first test brand: Emergency Water Filter Straw. No ads have launched. Its README sets compliance precedence for this brand only: the compliance doc overrides the foundational docs on claims and wording, and the other docs still stand for strategy, psychology, avatars, and angles. The harness still has no brand selected until Boss says to switch. Do not treat PureFlow as the global current brand.
 
 ## Not built yet
 
