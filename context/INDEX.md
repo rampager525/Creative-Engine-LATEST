@@ -2,6 +2,8 @@
 
 There are two brand-agnostic foundation books, and every brand or project loads from these. Each is stored as deep, chapter-by-chapter context files that keep the book's techniques, examples, nuances and warnings. Neither is a summary checklist. Every file ends with a labelled **"Adaptation for video and static ads"** section. Those sections are our extrapolation, not the authors'.
 
+The chapter files are the primary load. Open `breakthrough-advertising/source/breakthrough-advertising-schwartz.pdf` or `16-word-sales-letter/source/16-word-sales-letter-evaldo.pdf` only when the original wording, a full example, or a detail missing from a chapter file is needed.
+
 | Folder | Book | Role in the engine |
 |---|---|---|
 | `breakthrough-advertising/` (00-INDEX + 17 files) | Eugene M. Schwartz, *Breakthrough Advertising* (1966) | **Strategy and craft depth.** Mass desire, awareness and sophistication diagnosis, 38 headline methods, the seven body-copy techniques (intensification, identification, gradualization, redefinition, mechanization, concentration, camouflage), and verification, interweaving, structure, momentum and mood. |

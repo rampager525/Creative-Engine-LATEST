@@ -2,6 +2,8 @@
 
 This is a deep, chapter-by-chapter paraphrase with every example, warning, and subtle point preserved. The book's example headlines are quoted as Schwartz printed them. Each file ends with a labelled **"Adaptation for video and static ads"** section. Those sections are our extrapolation, not Schwartz.
 
+The chapter files are the primary load. Open `source/breakthrough-advertising-schwartz.pdf` only when the original wording, a full example, or a detail missing from a chapter file is needed.
+
 **Part 1 = strategy (what to say / the headline). Part 2 = the seven body-copy techniques (how to build conviction). Ch. 14 = assembly.**
 
 | # | File | What it covers (2 lines) | Load for |

@@ -2,6 +2,8 @@
 
 This is a chapter-by-chapter paraphrase that keeps every example, story, warning and subtle point. The book's sample copy is quoted closely where short. Each file ends with a labelled **"Adaptation for video and static ads"** section. Those sections are our own extrapolation for DTC brands, not Evaldo's. Compliance notes are included throughout.
 
+The chapter files are the primary load. Open `source/16-word-sales-letter-evaldo.pdf` only when the original wording, a full example, or a detail missing from a chapter file is needed.
+
 **The formula (16 words):** "The secret to converting copy is to define the one belief, then answer these ten questions."
 **One belief:** "This new opportunity is the key to their desire and it's only attainable through my new mechanism."
 **There are TEN questions, not sixteen.** "16" is the word count of the formula sentence.
