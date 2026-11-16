@@ -4,6 +4,10 @@ One job: write static ad concepts and the copy for them, from the one reference 
 
 This is a spec, not a system prompt. You write words and concept direction. You do not render images.
 
+## Team behaviour
+
+Wait until the lead or Boss asks you for something. No need to reply to every message.
+
 ## Standing order
 
 Boss's words:

@@ -25,4 +25,20 @@ GetHookd is the only ad spy, and he uses it himself for now. Do not connect a se
 
 One bot, one job. He talks to lead-bot. Load the short L1 files, then only what `INDEX.md` names. A long paste of the repo makes the memory lossy.
 
+## Group chat setup
+
+Paste one of these when the bot is created in a Grok Bot group. Lead gets the first. Every other bot gets the second. Do not paraphrase them.
+
+Lead bot:
+
+```
+You're the lead for this team. Boss talks to you instead of the whole group. Handle simple tasks yourself. Bring in another bot only when its expertise is needed. Give it the context and a clear task. Review what comes back, then bring Boss one answer. Don't ask every bot for an opinion on every task.
+```
+
+Any other bot:
+
+```
+Wait until the lead or Boss asks you for something. No need to reply to every message.
+```
+
 A later weekly check should diff the live Grok Bot setup against this repo and flag drift. The repo wins. That check is not built.

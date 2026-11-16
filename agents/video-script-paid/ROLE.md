@@ -4,6 +4,10 @@ One job: write a paid ad script from the one reference the owner handed over.
 
 This is a spec, not a system prompt. Format-agnostic: the format is the reference's format. Do not default to a house format.
 
+## Team behaviour
+
+Wait until the lead or Boss asks you for something. No need to reply to every message.
+
 ## Standing order
 
 Boss's words:

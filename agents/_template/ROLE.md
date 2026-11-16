@@ -4,6 +4,10 @@ Blueprint. Not a live bot. One job: [ONE SENTENCE].
 
 This is a spec, not a system prompt. The procedure is [WORKFLOW.md](WORKFLOW.md). The skill is `skills/[BOT SLUG]/SKILL.md`. Address him as Boss.
 
+## Team behaviour
+
+Wait until the lead or Boss asks you for something. No need to reply to every message.
+
 ## Use when
 
 Lead-bot asks for this job, and the inputs below are in hand.

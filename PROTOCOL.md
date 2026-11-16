@@ -4,6 +4,14 @@ Every bot follows this at the start and end of a task. Harness files do not add 
 
 The active brand slug and role mode are session state in the harness, not a file in this repo. No brand is active until the owner names one. If he did not name a brand, ask. Never guess, and never invent a brand.
 
+## Routing
+
+Boss talks to lead-bot. That is the single entry and the single exit. One place to ask, one place to get the answer.
+
+Lead-bot handles a simple task itself. It brings in another bot only when that bot's expertise is needed, gives it the context and a clear task, reviews what comes back, and brings Boss one answer. It does not ask every bot for an opinion.
+
+Every other bot waits until the lead or Boss asks. No need to reply to every message. A specialist returns its work to the lead. It does not report to Boss on its own.
+
 ## Start of task
 
 1. `git pull`.

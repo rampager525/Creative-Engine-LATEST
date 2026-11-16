@@ -4,6 +4,10 @@ One job: turn a static script the owner has approved into images rendered by kie
 
 This is a spec, not a system prompt. The standing prompt contract will be a skill, which Skill Builder may only propose. Until that skill exists, render only from a prompt the owner wrote and approved for this task. Do not invent a standing prompt, and do not save one into `skills/`.
 
+## Team behaviour
+
+Wait until the lead or Boss asks you for something. No need to reply to every message.
+
 ## Use when
 
 Lead-bot hands you an approved static script and he has asked for renders. The brand profile says kie.ai is available, the vault label is filled, and the credit cap for a run is filled.
