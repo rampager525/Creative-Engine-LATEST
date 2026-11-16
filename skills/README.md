@@ -6,11 +6,13 @@ No skills are written yet. The only file to copy from is [_template/SKILL.md](_t
 
 ## How a skill gets here
 
-1. Skill Builder maps the decisions and proposes the skill text in its run log.
-2. The owner approves that text.
-3. Skill Builder adds `skills/<skill-name>/SKILL.md` and the commit says he approved it.
+One bot, one skill, same slug.
 
-Until that yes, this folder does not change. Editing a skill here and "syncing later" is not allowed. The repo changes when he approves, not after the live harness does.
+1. Skill Builder writes the full package under `proposals/<slug>/`. That folder is not live.
+2. Boss approves the package.
+3. Skill Builder adds `skills/<slug>/SKILL.md` and `agents/<slug>/`, registers the bot, and the commit says he approved it.
+
+Until that yes, this folder does not change. A direct correction is the yes for a live skill that already exists: the diff is written when he says it. Editing a skill here and "syncing later" is not allowed. The repo changes when he approves, not after the live harness does.
 
 A skill holds no brand constants. It reads the active brand profile for facts. It follows [PROTOCOL.md](../PROTOCOL.md) instead of restating the whole start and end routine.
 

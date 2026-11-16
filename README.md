@@ -28,7 +28,7 @@ Approved briefs and scripts go to Google Docs, in the Google account and Drive f
 | --- | --- |
 | [OPERATOR.md](OPERATOR.md) | Who he is to the bots, role modes, founding principles, approval rules |
 | [agents/](agents/INDEX.md) | One spec per bot |
-| [skills/](skills/README.md) | Portable skills. None written yet. Changes need his approval |
+| [skills/](skills/README.md) | Portable skills. None live yet. One bot, one skill. Changes need his approval |
 | [core/](core/README.md) | Universal rules in force, and lessons with no client detail |
 | [context/](context/README.md) | His universal craft docs, when he adds them |
 | [brands/](brands/README.md) | One folder per brand. Only a template exists today |

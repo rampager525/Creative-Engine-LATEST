@@ -21,8 +21,9 @@ Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`
 
 | Path | What it is | Read when |
 | --- | --- | --- |
-| [agents/](agents/INDEX.md) | Phase 1 bot specs, and a one-line list of later bots | Routing work, or editing a role |
-| [skills/](skills/README.md) | Skill template only. No skills yet | A skill is proposed or, later, run |
+| [agents/](agents/INDEX.md) | Phase 1 bot specs, the new-bot blueprint, and a one-line list of later bots | Routing work, or editing a role |
+| [skills/](skills/README.md) | Skill template only. No live skills yet. One bot, one skill | A skill is proposed or, later, run |
+| [proposals/](proposals/README.md) | Draft bot packages. Not live | Skill Builder is drafting, or Boss is reviewing a package |
 | [core/](core/README.md) | Universal rules and client-free lessons | Every task reads `core/CURRENT.md` only |
 | [core/templates/ENTRY.md](core/templates/ENTRY.md) | Standard log entry | Writing feedback, tests, or learnings |
 | [context/](context/README.md) | Craft context. Start at [context/INDEX.md](context/INDEX.md), then only the chapter it names | A script, static, or other writing task |

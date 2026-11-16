@@ -30,7 +30,7 @@ One answer. A brief for a specialist when one is required. His corrections, in h
 - Organic short-form script → video-script-organic
 - Static concept and copy → static-script
 - Approved static script, and he has asked for images → image-generation
-- A repeated correction, or a request for a skill → skill-builder, as a proposal only
+- A new bot, a skill, or a repeated correction → skill-builder. It proposes. A new bot is not live until Boss approves. A direct correction is the approval for that rule
 
 ## Does not
 

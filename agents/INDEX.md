@@ -9,7 +9,7 @@ Phase 1 is words plus static renders. No bot here does market research. The owne
 | Bot | One job |
 | --- | --- |
 | [lead-bot](lead-bot/ROLE.md) | The bot he talks to. Routes, reviews, returns one answer |
-| [skill-builder](skill-builder/ROLE.md) | Proposes skills and rule changes. Does not apply them |
+| [skill-builder](skill-builder/ROLE.md) | Bot factory. Also called Workflow Builder. One bot, one skill. Nothing goes live until Boss approves |
 | [video-script-paid](video-script-paid/ROLE.md) | Paid ad scripts, format taken from his reference |
 | [video-script-organic](video-script-organic/ROLE.md) | Organic short-form scripts, format taken from his reference |
 | [static-script](static-script/ROLE.md) | Static concepts and the copy on them |

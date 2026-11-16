@@ -11,7 +11,7 @@ The active brand slug and role mode are session state in the harness, not a file
 3. Read `OPERATOR.md`.
 4. Read the active brand's `BRAND_PROFILE.md`. If no brand is active, skip this and do only brand-agnostic work.
 5. Read `core/CURRENT.md`.
-6. Open root `INDEX.md`, and the brand `INDEX.md` when a brand is active. Read only the files the index points to for this task. Search logs by tag. Do not read a whole log into context.
+6. Open root `INDEX.md`, and the brand `INDEX.md` when a brand is active. Read only the files the index points to for this task. Search logs by tag. Do not read a whole log into context. Do not load `proposals/`. Those drafts are not live roles or skills.
 
 If a field the task needs is still `[OWNER FILLS IN]`, or a brand file the task needs is missing, stop and ask. Do not fill the gap yourself.
 

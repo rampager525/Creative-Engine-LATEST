@@ -14,3 +14,5 @@ Phase 1 handoff. The longer daily chain (research digest, video production, land
 8. Every bot logs the run, updates the index, commits, and pushes.
 
 He does the creative research himself for now. There is no swipe-file library and no evergreen ads database in this repo. Both are future, and only if he asks.
+
+A new bot is built by skill-builder, one skill per bot, and it stays a draft under `proposals/` until he approves. Procedure: [agents/skill-builder/WORKFLOW.md](../agents/skill-builder/WORKFLOW.md).

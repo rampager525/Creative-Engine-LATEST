@@ -9,13 +9,15 @@ Who owns each file, and who has it claimed right now. Claims should be empty bet
 | `OPERATOR.md`, `PROTOCOL.md`, `README.md`, `AGENTS.md`, `CLAUDE.md` | Owner (human) | Read |
 | `INDEX.md` | lead-bot | Claim, then edit, at the end of a task |
 | `LOCKS.md` | lead-bot | Append or release only their own claim row |
-| `core/CURRENT.md`, `core/learnings.jsonl` | skill-builder | Read. A write waits for the owner's approval |
-| `skills/` | skill-builder | No writes until he approves a proposal. Then skill-builder writes |
-| `agents/<bot>/ROLE.md` | Owner (human) | Skill-builder may propose in its run log. It does not edit the file until he approves |
+| `core/CURRENT.md`, `core/learnings.jsonl` | skill-builder | Read. An inferred write waits for his approval. A direct correction or a rule he planted is written when he says it |
+| `skills/` | skill-builder | No writes until he approves a proposal, or the write is his direct correction. Then skill-builder writes |
+| `agents/<bot>/ROLE.md` and the rest of that bot's folder | Owner (human) until that bot is approved | Skill-builder writes the folder only after he approves the package, or when applying a correction he already gave |
+| `agents/_template/` | Owner (human) | The factory pattern. Skill-builder reads it. A change to the pattern is a proposal |
+| `proposals/` | skill-builder | Drafts. Not live. Other bots do not load them as roles or skills |
 | `learnings/PATTERNS.md` | skill-builder | Read |
 | `logs/<bot>/` | That bot | Append only inside their own folder |
 | `brands/<brand>/BRAND_PROFILE.md`, `profile.md`, `brand-files/` | Owner (human), with lead-bot during onboarding | Read. Stop when a field is blank |
-| `brands/<brand>/CURRENT.md` | skill-builder | Read. A write waits for his approval |
+| `brands/<brand>/CURRENT.md` | skill-builder | Read. An inferred write waits for his approval. A direct correction or a rule he planted is written when he says it |
 | `brands/<brand>/feedback.jsonl`, `tests.jsonl`, `learnings.jsonl` | lead-bot | Any bot that did the work may append one standard entry |
 | `brands/<brand>/problems/` | Owner (human) | A script bot may record the one reference he just handed over, and nothing else |
 | `brands/<brand>/statics/register.md` | image-generation | Read. Append a row only after a render he approved |

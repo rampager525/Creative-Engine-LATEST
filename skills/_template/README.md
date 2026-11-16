@@ -1,5 +1,5 @@
 # Skill template
 
-[SKILL.md](SKILL.md) is the blank shape: inputs, steps, rules, output, common mistakes.
+[SKILL.md](SKILL.md) is the blank shape: inputs, steps, rules, context load, brand files, output, QA, handoffs, logging, common mistakes.
 
-Copy it to `skills/<skill-name>/SKILL.md` only after the owner approves a Skill Builder proposal. Leave this copy blank.
+Skill Builder copies it into `proposals/<slug>/`. It becomes `skills/<slug>/SKILL.md` only after Boss approves. Leave this copy blank. One bot, one skill, same slug.
