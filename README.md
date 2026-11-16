@@ -7,7 +7,7 @@ The owner is a direct-response creative strategist. He works client brands in **
 ## Start here
 
 1. Read [PROTOCOL.md](PROTOCOL.md). That is how every bot starts and ends a task.
-2. Fill the `[OWNER FILLS IN]` lines in [OPERATOR.md](OPERATOR.md). Leave a line blank if you do not know it yet. Bots stop and ask rather than guess.
+2. Read [OPERATOR.md](OPERATOR.md). It is filled. Brand folders still have `[OWNER FILLS IN]` lines. Leave a line blank rather than guess.
 3. When a brand is ready, copy [brands/_template](brands/_template) to `brands/<slug>` and fill it. Keep real brand facts out of `_template`.
 4. Point the harness at this repo: [harness/grok-bot.md](harness/grok-bot.md), [AGENTS.md](AGENTS.md), or [CLAUDE.md](CLAUDE.md). They all follow the same protocol.
 5. Talk to the lead bot. It does simple work itself and pulls a specialist only when the job needs one.

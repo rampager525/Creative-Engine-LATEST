@@ -6,7 +6,7 @@ The repo copy is the source. Recreate the schedule in a harness from this file. 
 
 ## Weekly pattern routine
 
-**Purpose.** Distill the week's logs into patterns with evidence, and propose skill changes. This is the learning step. Skip it and the logs never become rules.
+**Purpose.** Distill the week's logs into patterns with evidence. This pass writes the patterns down. It is not the approval meeting. His direct corrections are already rules and do not wait for it.
 
 **Schedule.** [OWNER FILLS IN]. Example shape only, not a decision: `0 7 * * 1`.
 
@@ -15,12 +15,12 @@ The repo copy is the source. Recreate the schedule in a harness from this file. 
 **Does.**
 
 1. Group repeated corrections and repeated results. Quote his corrections verbatim.
-2. Append patterns to `learnings/PATTERNS.md` with the evidence (which entries, which dates). Drop anything that is a single unconfirmed result, unless it is his direct correction.
+2. Append patterns to `learnings/PATTERNS.md` with the evidence (which entries, which dates). A result-based pattern needs 3 separate tests, unless he set a different count for that case. His direct correction is already a rule. Record his words. Do not hold them for this run.
 3. Sort each item: universal, rewritten with no client detail, or brand-specific, staying in that brand.
 4. Propose skill or `CURRENT.md` changes in the "Proposed skill changes" section. Include the decision map: input, context, output, where it goes.
-5. Send him a short changelog. Stop.
+5. Write any new proposal into `learnings/PATTERNS.md` with the evidence. Bring it to him when it is ready, including mid-week. Do not save it for this pass.
 
-**Does not.** Edit `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md`. Those wait for his approval, then Skill Builder writes them.
+**Does not.** Edit `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md`. Inferred rules wait for his approval. A direct correction or a rule he planted is already approved and is written when he says it, not at this meeting. Skill Builder writes those files.
 
 **Owner of the run.** skill-builder.
 

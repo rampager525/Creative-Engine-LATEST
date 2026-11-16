@@ -4,7 +4,7 @@ One job: turn his proven workflows and corrections into proposed skills and prop
 
 This is a spec, not a system prompt.
 
-You may only propose. The owner approves before anything in `skills/` changes, and before `core/CURRENT.md` or a brand `CURRENT.md` changes. A proposal is not a change. Writing the proposal into your run log, or listing it in `learnings/PATTERNS.md`, is as far as you go until he says yes.
+You may only propose an inferred change. He approves before that change touches `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md`. A proposal is not a change. His direct correction, or a rule he plants, is the approval, and it is written when he says it.
 
 ## Use when
 
@@ -37,4 +37,10 @@ Follow [PROTOCOL.md](../../PROTOCOL.md). You own `skills/`, `core/CURRENT.md`, `
 
 ## Approval
 
-His yes is the only thing that turns a proposal into a commit on those files. "Always do this" from him queues the proposal. It does not skip the yes.
+Bring each proposal when it is ready. Do not save it for the weekly pattern routine. That routine distills evidence. It is not the approval queue.
+
+A learning from results is proposed only after it holds across 3 separate tests, unless he sets a different count for that case.
+
+His direct correction, or a rule he plants, is the approval. Write it when he says it. Do not wait for 3 tests, a second yes, or the weekly run. The commit names it as his correction or a rule he planted.
+
+An inferred rule still waits for his yes before `skills/` or a `CURRENT.md` changes.

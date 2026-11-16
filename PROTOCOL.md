@@ -46,10 +46,10 @@ Load anything else only when the index says the task needs it. Long context make
 
 1. Log the run. When there is feedback, a result, or a lesson, also append a standard entry. Format: [core/templates/ENTRY.md](core/templates/ENTRY.md).
 2. The weekly pattern routine writes patterns in `learnings/PATTERNS.md`, each with evidence. It does not change `skills/`. Spec: [routines/README.md](routines/README.md).
-3. Skill Builder may propose a skill change or a `CURRENT.md` change. The owner approves before anything in `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md` is edited.
+3. Skill Builder may propose a skill change or a `CURRENT.md` change. Bring that proposal when it is ready. Do not hold it for the weekly pattern routine. The owner approves before anything in `skills/` or a `CURRENT.md` is edited, except a direct correction or a rule he plants: that is the approval, and it is written when he says it.
 4. A later clean-out drops rules he has retired. That routine is not built yet.
 
-His correction goes into the brand `feedback.jsonl` verbatim, plus the rule you heard in it. His direct correction outranks an inference. One test result stays a candidate until it has held across the number of tests he set in `OPERATOR.md`.
+His correction goes into the brand `feedback.jsonl` verbatim, plus the rule you heard in it. His direct correction, or a rule he plants, becomes a rule immediately and outranks an inference. A learning from results stays a candidate until it has held across 3 separate tests, unless he says otherwise for that case.
 
 A client's material never leaves that brand's folder. A lesson proposed for `core/` is rewritten with no client names, products, numbers, or quotes.
 

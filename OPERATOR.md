@@ -4,13 +4,23 @@ L1 file. Always loaded. Keep it to one or two pages. Bots read it and do not inv
 
 ## Who he is
 
-- Address him as: [OWNER FILLS IN]
+- Address him as: Boss.
 - He is a direct-response creative strategist. He runs client brands and his own brand through the same bots.
-- Standing orders, in his words: [OWNER FILLS IN]
-- Where his notes live today, besides this repo and Google Docs: [OWNER FILLS IN]
-- First-draft quality bar: [OWNER FILLS IN]
-- GitHub account that should own this repo, and whether company or client data may live here: [OWNER FILLS IN]. That ownership question is his to settle with his company. This file is not legal advice.
-- Harness he would move to next, if he leaves the current one: [OWNER FILLS IN]
+- Notes outside this repo and Google Docs: Apple Notes.
+- This repo belongs to his personal GitHub, @rampager525. Client and company data may live here, inside that brand's folder. Whether his company agrees is his to settle with them. Not legal advice.
+- If he leaves this harness: his own Grok Bot account, or Hermes.
+
+## Standing order
+
+For every writing bot, and especially every copy, script, and static-copy bot. His words:
+
+> Never write boring copy that makes people feel nothing, doesn't stop the scroll, or doesn't grab attention. Never write "soy" copy: watered down, toned down, hedged, safe. Be a direct-response demon: pattern-interrupt, stop the scroll, and shift the target audience's beliefs in the language and way they want to be spoken to.
+
+Claim limits in the brand profile still apply. Bold does not mean a false claim.
+
+## First-draft bar
+
+A draft he sees is one he would run with at most light edits. Before that, the bot scores it in an honest self-critique and it must clear above 8.5/10. The bot revises internally until it clears, and never shows him a draft below the bar. Eight or nine drafts out of ten need no edits from him.
 
 Money, CPA lines, and kill rules are per brand, in that brand's `profile.md`. There is no global number.
 
@@ -35,9 +45,9 @@ Founder mode still does not spend or launch without his approval. Those bots are
 
 ## Approval rules
 
-- Skill Builder may only propose a change to `skills/`. He approves before any file there is added or edited. The same gate covers `core/CURRENT.md` and each brand's `CURRENT.md`.
+- An inferred change to `skills/`, `core/CURRENT.md`, or a brand `CURRENT.md` is a proposal until he approves it. A direct correction or a rule he plants is written when he says it.
 - He approves a brief or script before it is created as a Google Doc, and he approves a static script before image-generation renders it.
-- His direct correction outranks anything a bot inferred. The newest evidence wins among inferences.
-- A learning from results stays a candidate until it has held across this many tests: [OWNER FILLS IN]. One result is not a rule.
-- He wants rule changes brought to him: [OWNER FILLS IN: weekly batch, or as they come].
+- His direct correction, or a rule he plants himself, becomes a rule immediately. It outranks anything a bot inferred. The newest evidence wins among inferences.
+- A learning from results becomes a rule only after it holds across 3 separate tests, unless he states otherwise for that case. One result is not a rule.
+- Bring rule changes as they come. Do not hold them for a weekly batch. The weekly pattern routine still distills logs. It is not the approval queue.
 - Client material stays inside that brand's folder. Only a generic craft lesson, rewritten with no client names, products, numbers, or quotes, may be proposed for `core/`.
