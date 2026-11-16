@@ -27,7 +27,7 @@ Always read, every task: [PROTOCOL.md](PROTOCOL.md), your `agents/<bot>/ROLE.md`
 | [core/](core/README.md) | Universal rules and client-free lessons | Every task reads `core/CURRENT.md` only |
 | [core/templates/ENTRY.md](core/templates/ENTRY.md) | Standard log entry | Writing feedback, tests, or learnings |
 | [context/](context/README.md) | Craft context. Start at [context/INDEX.md](context/INDEX.md), then only the chapter it names | A script, static, or other writing task |
-| [brands/](brands/README.md) | Brand folders. Only `_template` exists | Onboarding, or a named brand |
+| [brands/](brands/README.md) | Brand folders. `_template`, plus [pureflow](brands/pureflow/README.md) | Onboarding, or a named brand |
 | [logs/](logs/README.md) | Run logs per bot | End of task, or a weekly review |
 | [learnings/PATTERNS.md](learnings/PATTERNS.md) | Weekly patterns with evidence | Writing a brief, or the weekly routine |
 | [routines/](routines/README.md) | Weekly pattern routine and monthly audit, as specs | Running or changing a routine |
@@ -44,9 +44,11 @@ Two book sets, full depth. Load [context/INDEX.md](context/INDEX.md) and only th
 - `context/breakthrough-advertising/` — Breakthrough Advertising
 - `context/16-word-sales-letter/` — The 16-Word Sales Letter
 
-## Active brand
+## Brands in the repo
 
-None. `brands/_template` is a blank form, not a brand. Do not log work against it.
+`brands/_template` is a blank form, not a brand. Do not log work against it.
+
+[brands/pureflow](brands/pureflow/README.md) is the first test brand: Emergency Water Filter Straw. No ads have launched. The Compliance doc is binding and is loaded first. The harness still has no brand selected until Boss says to switch. Do not treat PureFlow as the global current brand.
 
 ## Not built yet
 

@@ -2,7 +2,7 @@
 
 A private, brand-agnostic brain for a team of single-job bots that write ad scripts and static ads for e-commerce brands. The repo is the source of truth. A harness (Grok Bot, Claude Code, Hermes, or another) only runs it.
 
-The owner is a direct-response creative strategist. He works client brands in **client strategist** mode and his own brand in **founder / operator** mode. No brand is stored here yet.
+The owner is a direct-response creative strategist. He works client brands in **client strategist** mode and his own brand in **founder / operator** mode. The first test brand is [PureFlow](brands/pureflow/README.md): Emergency Water Filter Straw, no ads launched yet, with a binding compliance doc.
 
 ## Start here
 
@@ -31,7 +31,7 @@ Approved briefs and scripts go to Google Docs, in the Gmail account and folder i
 | [skills/](skills/README.md) | Portable skills. None live yet. One bot, one skill. Changes need his approval |
 | [core/](core/README.md) | Universal rules in force, and lessons with no client detail |
 | [context/](context/README.md) | His universal craft docs, when he adds them |
-| [brands/](brands/README.md) | One folder per brand. Only a template exists today |
+| [brands/](brands/README.md) | One folder per brand. Template, plus PureFlow as the first test brand |
 | [logs/](logs/README.md) | Append-only run logs, one folder per bot |
 | [learnings/](learnings/PATTERNS.md) | Weekly patterns, with evidence |
 | [routines/](routines/README.md) | Planned weekly pattern routine and monthly audit |

@@ -4,7 +4,7 @@ One folder per brand and product, copied from [_template](_template). `_template
 
 The folder is `brands/<brand-slug>/`. Slug is lowercase, hyphens, no spaces. Do not use `_template` as a slug.
 
-Every brand document is named `[BRAND] Product Name - Doc Type`. Example: `[PUREFLOW] Emergency Water Filter - Copy Blocks`. The documents are stored in full. Do not summarize them and do not flatten them into a checklist.
+Every brand document is named `[BRAND] Product Name - Doc Type`. Example: `[PUREFLOW] Emergency Water Filter Straw - Copy Blocks`. The documents are stored in full. Do not summarize them and do not flatten them into a checklist.
 
 The engine is brand-agnostic. Skills, bots, and `core/` never contain a brand's name, claims, offers, accounts, or numbers. Breakthrough Advertising and The 16-Word Sales Letter stay in `context/`. Do not copy them into a brand folder.
 
@@ -20,6 +20,13 @@ Client material stays in that client's folder. A lesson can be proposed for `cor
 6. Ask Boss which Gmail account and Google Docs folder this brand uses. Record his answer in `destination.md`. There is no default.
 7. Tell lead-bot to switch to that slug. The harness stores the active slug. Do not write a global "current brand" file.
 
+## Brands
+
+| Slug | What it is |
+| --- | --- |
+| [_template](_template) | Blank form. Not a brand |
+| [pureflow](pureflow/README.md) | First test brand. Emergency Water Filter Straw. No ads launched yet. Binding compliance doc |
+
 ## What is not here yet
 
-No real brand folders. No swipe-file library and no evergreen ads database. He does the creative research himself for now, and hands over one reference per task.
+No swipe-file library and no evergreen ads database. He does the creative research himself for now, and hands over one reference per task.
